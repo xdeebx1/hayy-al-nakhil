@@ -1,0 +1,243 @@
+{
+ "count": 14,
+ "models": [
+  {
+   "uid": "american_colonial_house_3e536217e25545448762004ec55f1786",
+   "type": "",
+   "raw_units": {
+    "w": 21.948,
+    "h": 12.0,
+    "d": 13.458
+   },
+   "scale": 1,
+   "metres": {
+    "w": 21.95,
+    "h": 12.0,
+    "d": 13.46
+   },
+   "min_y_m": -0.749,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "beach_1014ad7c8a4c4aa8ba5e88fc6151aa4f",
+   "type": "",
+   "raw_units": {
+    "w": 254.043,
+    "h": 324.547,
+    "d": 292.405
+   },
+   "scale": 0.1,
+   "metres": {
+    "w": 25.4,
+    "h": 32.45,
+    "d": 29.24
+   },
+   "min_y_m": 0.564,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "beach_7c5a2ca6be8a4f1693cf5710567b39e7",
+   "type": "",
+   "raw_units": {
+    "w": 1.17,
+    "h": 3.449,
+    "d": 2.223
+   },
+   "scale": 1,
+   "metres": {
+    "w": 1.17,
+    "h": 3.45,
+    "d": 2.22
+   },
+   "min_y_m": -0.0,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "double_brick_apartment_block_1c5ff0638a9a4c63bccce4510b76c66e",
+   "type": "",
+   "raw_units": {
+    "w": 11.807,
+    "h": 26.12,
+    "d": 14.424
+   },
+   "scale": 1,
+   "metres": {
+    "w": 11.81,
+    "h": 26.12,
+    "d": 14.42
+   },
+   "min_y_m": -2.323,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "multi_family_resident_1_69f0e2ee6d544b589c452e736adcdffb",
+   "type": "",
+   "raw_units": {
+    "w": 15.853,
+    "h": 10.036,
+    "d": 11.186
+   },
+   "scale": 1,
+   "metres": {
+    "w": 15.85,
+    "h": 10.04,
+    "d": 11.19
+   },
+   "min_y_m": -14.745,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "railing_1282b987814b44079d3f67a8bcac8dcc",
+   "type": "",
+   "raw_units": {
+    "w": 11.837,
+    "h": 1.315,
+    "d": 2.098
+   },
+   "scale": 1,
+   "metres": {
+    "w": 11.84,
+    "h": 1.31,
+    "d": 2.1
+   },
+   "min_y_m": 2.187,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "residential_120277ab2ab547be999cd4db59f4d9e3",
+   "type": "",
+   "raw_units": {
+    "w": 57.754,
+    "h": 39.946,
+    "d": 39.254
+   },
+   "scale": 1,
+   "metres": {
+    "w": 57.75,
+    "h": 39.95,
+    "d": 39.25
+   },
+   "min_y_m": -6.022,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "residential_16ed96dee1e04f7a8e1c80c956669b94",
+   "type": "",
+   "raw_units": {
+    "w": 1128.0,
+    "h": 1260.0,
+    "d": 1050.0
+   },
+   "scale": 0.01,
+   "metres": {
+    "w": 11.28,
+    "h": 12.6,
+    "d": 10.5
+   },
+   "min_y_m": -0.0,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "residential_1e371673cdac4d9cbf1a5eee2643926d",
+   "type": "",
+   "raw_units": {
+    "w": 26.818,
+    "h": 56.985,
+    "d": 21.969
+   },
+   "scale": 1,
+   "metres": {
+    "w": 26.82,
+    "h": 56.98,
+    "d": 21.97
+   },
+   "min_y_m": -8.985,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "residential_3765e750a77e4ddfa58bae42a2c6bb4c",
+   "type": "",
+   "raw_units": {
+    "w": 110.724,
+    "h": 30.294,
+    "d": 49.363
+   },
+   "scale": 1,
+   "metres": {
+    "w": 110.72,
+    "h": 30.29,
+    "d": 49.36
+   },
+   "min_y_m": -0.007,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "residential_568b83a809ec40ed9eb66591adea95c7",
+   "type": "",
+   "raw_units": {
+    "w": 32.799,
+    "h": 28.114,
+    "d": 45.57
+   },
+   "scale": 1,
+   "metres": {
+    "w": 32.8,
+    "h": 28.11,
+    "d": 45.57
+   },
+   "min_y_m": -0.0,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "residential_5dde46a9c3d545bbb8f09eba250e42bd",
+   "type": "",
+   "raw_units": {
+    "w": 833.595,
+    "h": 1099.869,
+    "d": 608.398
+   },
+   "scale": 0.1,
+   "metres": {
+    "w": 83.36,
+    "h": 109.99,
+    "d": 60.84
+   },
+   "min_y_m": -0.003,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "residential_a5d20ec6cb3b4e02b4e55ecf89cf2145",
+   "type": "",
+   "raw_units": {
+    "w": 826.228,
+    "h": 1673.789,
+    "d": 1222.272
+   },
+   "scale": 0.01,
+   "metres": {
+    "w": 8.26,
+    "h": 16.74,
+    "d": 12.22
+   },
+   "min_y_m": -0.0,
+   "file": "scene.gltf"
+  },
+  {
+   "uid": "villa_0e858284939343cb994233d40a48a20a",
+   "type": "",
+   "raw_units": {
+    "w": 27.049,
+    "h": 9.786,
+    "d": 34.994
+   },
+   "scale": 1,
+   "metres": {
+    "w": 27.05,
+    "h": 9.79,
+    "d": 34.99
+   },
+   "min_y_m": -1.22,
+   "file": "scene.gltf"
+  }
+ ]
+}
