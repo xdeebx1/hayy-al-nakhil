@@ -1,0 +1,29 @@
+{
+  "_source": "zoning plan sheet /downloads/zoning-plan-hayy-al-nakhil-8cb6142d.png (zoning-plan-hayy-al-nakhil-8cb6142d.png, 1240x1930)",
+  "_notes": "Counts read from the plan's district table and verified: they sum to the plan's stated total of 2,577 buildings. Street widths are the metres column of the same table (street type + width per district). Area km2 from the table. Model types needed: 270; missing: 143.",
+  "island": {
+    "size_km": [9.7, 10.5],
+    "land_km2": 66.5,
+    "empty_percent": 62,
+    "map_bbox_px": {"x": [120, 1111], "y": [130, 1130]},
+    "world_origin": "island centre = (0,0); +x east, +z north",
+    "world_size_m": [9700, 10500]
+  },
+  "totals": {"districts": 14, "buildings": 2577, "area_km2": 22.2, "model_types_needed": 270, "model_types_missing": 143},
+  "districts": [
+    {"id": 1,  "key": "PORT",             "ar": "الميناء",           "area_km2": 1.0, "buildings": 102, "streets": [{"type": "ميناء",  "width_m": 12}], "swatch_rgb": [78, 116, 190]},
+    {"id": 2,  "key": "INDUSTRIAL",       "ar": "المنطقة الصناعية",  "area_km2": 1.0, "buildings": 117, "streets": [{"type": "مخازن", "width_m": 10}], "swatch_rgb": [148, 108, 164]},
+    {"id": 3,  "key": "DOWNTOWN",         "ar": "وسط البلد",         "area_km2": 1.4, "buildings": 445, "streets": [{"type": "تجاري", "width_m": 9}], "swatch_rgb": [203, 52, 46]},
+    {"id": 4,  "key": "MIDTOWN",          "ar": "الحي التجاري",      "area_km2": 0.5, "buildings": 314, "streets": [{"type": "تجاري", "width_m": 4}, {"type": "سكني", "width_m": 10}], "swatch_rgb": [232, 116, 44]},
+    {"id": 5,  "key": "CENTRAL_RES",      "ar": "السكني الأوسط",     "area_km2": 0.3, "buildings": 216, "streets": [{"type": "سكني", "width_m": 12}], "swatch_rgb": [243, 176, 82]},
+    {"id": 6,  "key": "WEST_RES",         "ar": "السكني الغربي",     "area_km2": 1.0, "buildings": 589, "streets": [{"type": "سكني", "width_m": 14}], "swatch_rgb": [243, 176, 82]},
+    {"id": 7,  "key": "BEACH_STRIP",      "ar": "الكورنيش",          "area_km2": 0.2, "buildings": 25,  "streets": [{"type": "شاطئ", "width_m": 12}], "swatch_rgb": [252, 238, 196]},
+    {"id": 8,  "key": "CITY_HILLS",       "ar": "تلال المدينة",      "area_km2": 2.4, "buildings": 269, "streets": [{"type": "فيلا", "width_m": 12}], "swatch_rgb": [166, 198, 106]},
+    {"id": 9,  "key": "SUBURBS",          "ar": "الضواحي",           "area_km2": 1.8, "buildings": 263, "streets": [{"type": "سكني", "width_m": 9}, {"type": "فيلا", "width_m": 10}], "swatch_rgb": [247, 216, 152]},
+    {"id": 10, "key": "FARMLAND",         "ar": "الريف",             "area_km2": 8.7, "buildings": 104, "streets": [{"type": "زراعي", "width_m": 12}], "swatch_rgb": [116, 162, 92]},
+    {"id": 11, "key": "COASTAL_HWY",      "ar": "الطريق الساحلي",    "area_km2": 1.9, "buildings": 12,  "streets": [], "swatch_rgb": [138, 143, 154]},
+    {"id": 12, "key": "DESERT_VILLAGE",   "ar": "القرية",            "area_km2": 0.7, "buildings": 41,  "streets": [{"type": "صحراوي", "width_m": 12}], "swatch_rgb": [206, 148, 86]},
+    {"id": 13, "key": "DIRT_AIRSTRIP",    "ar": "المطار الترابي",    "area_km2": 0.3, "buildings": 1,   "streets": [], "swatch_rgb": [186, 176, 156]},
+    {"id": 14, "key": "NW_COASTAL_TOWN",  "ar": "البلدة الساحلية",   "area_km2": 0.9, "buildings": 79,  "streets": [{"type": "ساحلية", "width_m": 6}], "swatch_rgb": [206, 148, 86]}
+  ]
+}
