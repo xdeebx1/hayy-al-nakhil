@@ -1,0 +1,1453 @@
+{
+ "american_colonial_house_3e536217e25545448762004ec55f1786_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 39,
+    "materials": 22
+   }
+  ],
+  "bytes": 1078923
+ },
+ "beach_7c5a2ca6be8a4f1693cf5710567b39e7_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 1037515
+ },
+ "condo_low_rise_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 702557
+ },
+ "double_brick_apartment_block_1c5ff0638a9a4c63bccce4510b76c66e_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 1
+   }
+  ],
+  "bytes": 1278596
+ },
+ "farmland_7a238da3d07a48db940aa25012cfe910_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 8,
+    "materials": 4
+   }
+  ],
+  "bytes": 22484257
+ },
+ "farmland_e4cdf59e867a4e3ca1cd49cf19ca19c2_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 6,
+    "materials": 5
+   }
+  ],
+  "bytes": 16254883
+ },
+ "fire_station_no_1_87edf04deb28434993274d9f05070865_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 1667645
+ },
+ "high_school_598966bbb00c4f12989ae8126b04324d_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 26,
+    "materials": 26
+   }
+  ],
+  "bytes": 6568084
+ },
+ "highrise_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 181,
+    "materials": 15
+   }
+  ],
+  "bytes": 5312553
+ },
+ "luxury_villa_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 368,
+    "materials": 22
+   }
+  ],
+  "bytes": 167807
+ },
+ "multi_family_resident_1_69f0e2ee6d544b589c452e736adcdffb_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 22,
+    "materials": 10
+   }
+  ],
+  "bytes": 701060
+ },
+ "railing_1282b987814b44079d3f67a8bcac8dcc_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 236,
+    "materials": 1
+   }
+  ],
+  "bytes": 297103
+ },
+ "residential_09dafab2164c4112aab37064166b9fc4_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 1082,
+    "materials": 23
+   }
+  ],
+  "bytes": 21434903
+ },
+ "residential_120277ab2ab547be999cd4db59f4d9e3_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1095,
+    "materials": 20
+   }
+  ],
+  "bytes": 797946
+ },
+ "residential_16ed96dee1e04f7a8e1c80c956669b94_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 51,
+    "materials": 12
+   }
+  ],
+  "bytes": 412714
+ },
+ "residential_1e371673cdac4d9cbf1a5eee2643926d_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1248,
+    "materials": 19
+   }
+  ],
+  "bytes": 1258312
+ },
+ "residential_3765e750a77e4ddfa58bae42a2c6bb4c_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 11,
+    "materials": 8
+   }
+  ],
+  "bytes": 735402
+ },
+ "residential_568b83a809ec40ed9eb66591adea95c7_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 751,
+    "materials": 20
+   }
+  ],
+  "bytes": 309638
+ },
+ "residential_5dde46a9c3d545bbb8f09eba250e42bd_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 34,
+    "materials": 26
+   }
+  ],
+  "bytes": 1002069
+ },
+ "residential_a5d20ec6cb3b4e02b4e55ecf89cf2145_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 26,
+    "materials": 22
+   }
+  ],
+  "bytes": 750753
+ },
+ "simple_university_building_404c0afd50134888825f525192e8d61b_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 114,
+    "materials": 12
+   }
+  ],
+  "bytes": 14277119
+ },
+ "villa_0e858284939343cb994233d40a48a20a_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1345,
+    "materials": 21
+   }
+  ],
+  "bytes": 315273
+ },
+ "01-hayy-al-nakhil-source-707a445c.zip": {
+  "gltf_files": 0,
+  "specgloss": false,
+  "detail": [],
+  "bytes": 3590708
+ },
+ "beach_7c5a2ca6be8a4f1693cf5710567b39e7_gltf (1).zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 1037515
+ },
+ "double_brick_apartment_block_1c5ff0638a9a4c63bccce4510b76c66e_gltf (1).zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 1
+   }
+  ],
+  "bytes": 1278596
+ },
+ "residential_120277ab2ab547be999cd4db59f4d9e3_gltf (1).zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1095,
+    "materials": 20
+   }
+  ],
+  "bytes": 797946
+ },
+ "residential_14c4e6c41ea04b1a81c6058866d60b73_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 42,
+    "materials": 30
+   }
+  ],
+  "bytes": 1953492
+ },
+ "residential_18e21ef521664c06aafd3eb5990956b2_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 347,
+    "materials": 14
+   }
+  ],
+  "bytes": 9865502
+ },
+ "residential_19ad467634dc419a9e4da3d27a3a3be6_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 521,
+    "materials": 20
+   }
+  ],
+  "bytes": 26102282
+ },
+ "residential_6ddd46363e7d466a80bf3e0b4412f939_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 879,
+    "materials": 16
+   }
+  ],
+  "bytes": 19036310
+ },
+ "residential_97cb8bcc510b4985ab11bcf261284215_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 227,
+    "materials": 17
+   }
+  ],
+  "bytes": 5198171
+ },
+ "residential_d1e54b379c664a349cd4a288527317c8_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 66,
+    "materials": 24
+   }
+  ],
+  "bytes": 3415109
+ },
+ "residential_d4959af16d8f4524844e8b97d3e9772b_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 18,
+    "materials": 15
+   }
+  ],
+  "bytes": 11933117
+ },
+ "residential_f0ed2eeb6edf4b1a97a645d793b8a587_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 1084,
+    "materials": 14
+   }
+  ],
+  "bytes": 11017506
+ },
+ "villa_1dff9af9099d4a76ae95bd9d30ef71d2_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 294,
+    "materials": 26
+   }
+  ],
+  "bytes": 26200671
+ },
+ "villa_3ff9e20423ad47b08224670925cd6aaa_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 289,
+    "materials": 45
+   }
+  ],
+  "bytes": 7670730
+ },
+ "villa_c9d13217f4cc4f098d8c221a9dbbbc27_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 3789,
+    "materials": 28
+   }
+  ],
+  "bytes": 2813887
+ },
+ "villa_e2c66f68ca6746df8d0c1aedafe24e56_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 339,
+    "materials": 41
+   }
+  ],
+  "bytes": 24097819
+ },
+ "beach_0637a559fcf2495aae5cf3e645eca29c_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 7,
+    "materials": 1
+   }
+  ],
+  "bytes": 22152014
+ },
+ "beach_1014ad7c8a4c4aa8ba5e88fc6151aa4f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 12,
+    "materials": 8
+   }
+  ],
+  "bytes": 57994
+ },
+ "beach_33c9cef085304c6cbbbe3d73eee93dcc_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 15275189
+ },
+ "beach_472c3e97f5fc4018a46096d636c89fcc_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 252,
+    "materials": 15
+   }
+  ],
+  "bytes": 3142808
+ },
+ "beach_6e0e5cc33a1542679f8383e9e260eb90_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 6,
+    "materials": 4
+   }
+  ],
+  "bytes": 24958037
+ },
+ "beach_da9838a86f594664b1dc4dba7edf1fe2_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 1
+   }
+  ],
+  "bytes": 15737774
+ },
+ "desert_867910e78d674d608909aa5001b0064f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 8,
+    "materials": 1
+   }
+  ],
+  "bytes": 20053915
+ },
+ "house_x_x_9f70819fed454b6fbe917d8c5e1022e7_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 14728395
+ },
+ "pedestrian_bridge_e64b5d3c00ef4f0a919038fa1f10f9e9_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 23,
+    "materials": 12
+   }
+  ],
+  "bytes": 7233161
+ },
+ "port_92bf3d3d7ebc45ada55d46637b9b7586_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 16,
+    "materials": 15
+   }
+  ],
+  "bytes": 15231027
+ },
+ "shop_awning_e8720eef53cc4202a44657e28dfbda96_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 10199595
+ },
+ "store_front_from_night_work_in_a_shop_c1d1f4cad3ef4249a9e806ef3245fa7c_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 24,
+    "materials": 13
+   }
+  ],
+  "bytes": 22457242
+ },
+ "town_63f56e450b8e43058bc67a150067c973_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 5,
+    "materials": 5
+   }
+  ],
+  "bytes": 8969077
+ },
+ "town_6e33005fba3542a2aa61e187321d465e_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 33,
+    "materials": 14
+   }
+  ],
+  "bytes": 5244160
+ },
+ "town_dab98033118949728804bfc5f4076b8f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 7,
+    "materials": 2
+   }
+  ],
+  "bytes": 12526820
+ },
+ "villa_6fc3a756dacd40af8c6e4e3b8e674ea2_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 58,
+    "materials": 43
+   }
+  ],
+  "bytes": 7512986
+ },
+ "villa_747061111b684583968ac4759c3b69ac_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 22,
+    "materials": 17
+   }
+  ],
+  "bytes": 8445110
+ },
+ "villa_7e2e08b30bc8448b9a5ddba7f2765e2b_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 98,
+    "materials": 75
+   }
+  ],
+  "bytes": 5993482
+ },
+ "water_tower_538148d339614ccfa596e6a63f2919be_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 5,
+    "materials": 5
+   }
+  ],
+  "bytes": 8855245
+ },
+ "concrete_planter_box_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 6484325
+ },
+ "doric_order_columns_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 4
+   }
+  ],
+  "bytes": 16687244
+ },
+ "dumpster_989ea7f01b924859b3484ee27103e8d9_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 2
+   }
+  ],
+  "bytes": 19609539
+ },
+ "fence_pack_low_poly_game_ready_f2ed9f555ff64eae95b408409cbff602_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 112,
+    "materials": 3
+   }
+  ],
+  "bytes": 5155355
+ },
+ "modular_street_seating_gltf_2k.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "modular_street_seating_2k.gltf",
+    "required": [],
+    "meshes": 16,
+    "materials": 5
+   }
+  ],
+  "bytes": 25649963
+ },
+ "port_122b2149e81c4b038e688ce1c10b3ed3_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 50,
+    "materials": 49
+   }
+  ],
+  "bytes": 6375155
+ },
+ "port_1571bbf7938a45199d7e44fb2e9de885_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 3
+   }
+  ],
+  "bytes": 2465429
+ },
+ "port_22135f8937194b6aba964b05e3608620_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 39,
+    "materials": 29
+   }
+  ],
+  "bytes": 10555897
+ },
+ "port_4c7050163da94332a5fab662646e2984_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 181,
+    "materials": 63
+   }
+  ],
+  "bytes": 10577674
+ },
+ "port_73d21c990e634589b0c130777751be28_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 33,
+    "materials": 19
+   }
+  ],
+  "bytes": 9417116
+ },
+ "port_93d2393234f64a859b5b4f250c5ba64e_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 42,
+    "materials": 20
+   }
+  ],
+  "bytes": 21571912
+ },
+ "port_aaa41cca946b4a08bc08cf692b7757be_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 5,
+    "materials": 3
+   }
+  ],
+  "bytes": 21239841
+ },
+ "port_e79f0768aec6431d8e6f3874e5acc5f2_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 1
+   }
+  ],
+  "bytes": 11211374
+ },
+ "port_e7a7c37fae2246fea091e5139dfde925_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1319,
+    "materials": 48
+   }
+  ],
+  "bytes": 22607740
+ },
+ "port_eec45ad2a0f04dce907149a9a22c9800_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 27,
+    "materials": 5
+   }
+  ],
+  "bytes": 3248218
+ },
+ "port_f237d79d2a934a7589b9d9f1bdc42638_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 1
+   }
+  ],
+  "bytes": 17357152
+ },
+ "port_fea97b85ce194a9b9c4e79fc242e1034_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 19,
+    "materials": 5
+   }
+  ],
+  "bytes": 4386567
+ },
+ "street_001a960897dd46c9a6a439e5fb1167f8_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 5937325
+ },
+ "street_13eeb2da01c046a1a0fc8ce8a7e262ab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 7,
+    "materials": 1
+   }
+  ],
+  "bytes": 3537396
+ },
+ "street_1aa149ea01904fd79fc3f209bc198e7a_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 60,
+    "materials": 9
+   }
+  ],
+  "bytes": 6416269
+ },
+ "street_and_city_props_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 10,
+    "materials": 1
+   }
+  ],
+  "bytes": 10859997
+ },
+ "street_b7cebcfb4b1c4d4a97e22072800704ca_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 145,
+    "materials": 3
+   }
+  ],
+  "bytes": 22031165
+ },
+ "street_c39bf97110494b5db3de84165211f592_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 191,
+    "materials": 2
+   }
+  ],
+  "bytes": 20110841
+ },
+ "street_f0ac8cc0449549eb84b7bf3412637012_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 1
+   }
+  ],
+  "bytes": 10022098
+ },
+ "street_f61aeec14ff441abb0f6add5485a2e90_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 4
+   }
+  ],
+  "bytes": 4281484
+ },
+ "street_lamp_01_gltf_2k.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "street_lamp_01_2k.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 3
+   }
+  ],
+  "bytes": 5542251
+ },
+ "coconut_palm_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 5,
+    "materials": 5
+   }
+  ],
+  "bytes": 11674672
+ },
+ "desert_ab6b2d95c6a4463eae46347ffc226c79_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 64,
+    "materials": 1
+   }
+  ],
+  "bytes": 13003471
+ },
+ "desert_e52a730cae444a80b85ff1ee5bd20879_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 10,
+    "materials": 1
+   }
+  ],
+  "bytes": 19336813
+ },
+ "desert_f0e424595ce14df9b82c35b658beb882_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 1
+   }
+  ],
+  "bytes": 23375551
+ },
+ "flower_heliophila_2k_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "flower_heliophila_2k.gltf",
+    "required": [],
+    "meshes": 3,
+    "materials": 1
+   }
+  ],
+  "bytes": 5884684
+ },
+ "glass_canopy_entrance_a808e7e742f0491284ed8e61296c64f2_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 1
+   }
+  ],
+  "bytes": 7706726
+ },
+ "grass_bermuda_01_2k_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "grass_bermuda_01_2k.gltf",
+    "required": [],
+    "meshes": 21,
+    "materials": 1
+   }
+  ],
+  "bytes": 4649784
+ },
+ "grass_medium_01_2k_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "grass_medium_01_2k.gltf",
+    "required": [],
+    "meshes": 17,
+    "materials": 1
+   }
+  ],
+  "bytes": 7598176
+ },
+ "grass_medium_02_2k_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "grass_medium_02_2k.gltf",
+    "required": [],
+    "meshes": 5,
+    "materials": 1
+   }
+  ],
+  "bytes": 1561291
+ },
+ "island_tree_01_gltf_2k_split.zip": {
+  "error": "BadZipFile: Truncated file header"
+ },
+ "metal_and_concrete_guardrail_8_mb_a50e5b5cddc74d618b29391168eaab8f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 1
+   }
+  ],
+  "bytes": 6423946
+ },
+ "metal_billboard_advertising_single_sided_free_33c164cf9e4346d1b48eb0c49cb2643f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 1
+   }
+  ],
+  "bytes": 6422549
+ },
+ "metal_railing_modular_2048px_fe569b1c83ba4daab50787c9e4bb181f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 2,
+    "materials": 1
+   }
+  ],
+  "bytes": 5055455
+ },
+ "modular_chain_link_fence_set_bd85a8005ff0403cab2f1e9845016b8f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 5,
+    "materials": 1
+   }
+  ],
+  "bytes": 5279783
+ },
+ "mountain_1c2983644d6243f7993c3d8cbd11fe0d_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 614670
+ },
+ "mountain_5c0ea9bd09d244fbb1b58fc6d47e81a7_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 6076
+ },
+ "mountain_92ef3a61d1244e8186b4129b56e2c83d_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": true,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [
+     "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 8466265
+ },
+ "mountain_ae45c39f0550467394f4629ce39c45f7_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 1257845
+ },
+ "mountain_b9220720cec942fd870fd9c8af9c1494_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 3,
+    "materials": 1
+   }
+  ],
+  "bytes": 11070150
+ },
+ "mountain_e93cc933ea2b47f2bc54380e425a028f_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 602678
+ },
+ "mountain_f933a4e6d586473da03752fe7158a204_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "bytes": 16410178
+ },
+ "simple_free_fire_escape_staircase_c85e2eb125b6441eb8b30fecc9433992_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 4,
+    "materials": 4
+   }
+  ],
+  "bytes": 7506124
+ },
+ "staircase_guardrail_12_mb_c9c2081c39b046cb9415502f2d06d547_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 3,
+    "materials": 1
+   }
+  ],
+  "bytes": 9855722
+ },
+ "tropical_plants_pack_M02P_sketchfab_gltf.zip": {
+  "gltf_files": 1,
+  "specgloss": false,
+  "detail": [
+   {
+    "file": "scene.gltf",
+    "required": [],
+    "meshes": 26,
+    "materials": 11
+   }
+  ],
+  "bytes": 25313590
+ },
+ "backyard_utility_shed_70154ba65c7d4ba0b5f081fd0eb35f68_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "beach_8707a73922004d5f8b67088b91a7a393_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "building_neo_modular_1497bbc4fed94f87895cc9b922d16691_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "city_building_downtown_03_45579f49613f445f9df7043885c57740_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "downtown_brick_building_809e89fe200f43a3b4f0d8ae07be59e5_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "farmland_258a629cccda460dbc946aa70d44970e_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "farmland_2915246f92634bde9bba64b25b781f5e_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "farmland_b4a9f2991bad44fdaab0ccd8c202d085_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "farmland_b57ac42eb50d4a31bb644bf2afa70658_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "farmland_d8728ba46e794204b6089655f979089e_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ },
+ "mega_moduler_apartment_building_b92538b703ac449cbdbfead987f30ce7_gltf.7z": {
+  "specgloss": false,
+  "required_snippets": [],
+  "bytes_out": 0
+ }
+}
