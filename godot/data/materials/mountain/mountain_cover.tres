@@ -1,0 +1,44 @@
+[gd_resource type="ShaderMaterial" load_steps=10 format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/mountain/mountain_cover.gdshader" id="1_s"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Ground057/Ground057_albedo.jpg" id="2_a"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Ground057/Ground057_normal.jpg" id="2_n"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Ground031/Ground031_albedo.jpg" id="3_a"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Ground031/Ground031_normal.jpg" id="3_n"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Rock051/Rock051_albedo.jpg" id="4_a"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Rock051/Rock051_normal.jpg" id="4_n"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Rock060/Rock060_albedo.jpg" id="5_a"]
+[ext_resource type="Texture2D" path="res://assets/materials/mountain/textures/Rock060/Rock060_normal.jpg" id="5_n"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_s")
+shader_parameter/base_height = 40.0
+shader_parameter/peak_height = 2586.8
+shader_parameter/band_gravel_end = 0.16
+shader_parameter/band_scree_end = 0.44
+shader_parameter/band_rock_end = 0.78
+shader_parameter/band_blend = 0.10
+shader_parameter/slope_steep = 0.62
+shader_parameter/slope_snow_max = 0.50
+shader_parameter/snowline = 0.72
+shader_parameter/snow_noise = 0.10
+shader_parameter/scale_sand = 0.10
+shader_parameter/scale_scree = 0.16
+shader_parameter/scale_rock = 0.14
+shader_parameter/rough_sand = 0.92
+shader_parameter/rough_scree = 0.88
+shader_parameter/rough_rock = 0.80
+shader_parameter/rough_darkrock = 0.82
+shader_parameter/rough_snow = 0.45
+shader_parameter/normal_depth = 1.0
+shader_parameter/snow_color = Color(0.93, 0.95, 0.98, 1)
+shader_parameter/snow_shade = Color(0.72, 0.79, 0.90, 1)
+shader_parameter/sand_albedo = ExtResource("2_a")
+shader_parameter/sand_normal = ExtResource("2_n")
+shader_parameter/scree_albedo = ExtResource("3_a")
+shader_parameter/scree_normal = ExtResource("3_n")
+shader_parameter/rock_albedo = ExtResource("4_a")
+shader_parameter/rock_normal = ExtResource("4_n")
+shader_parameter/darkrock_albedo = ExtResource("5_a")
+shader_parameter/darkrock_normal = ExtResource("5_n")

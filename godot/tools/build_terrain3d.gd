@@ -27,7 +27,7 @@ func _ready() -> void:
 	terrain.free_editor_textures = false
 
 	# zone materials from the design agent: 22 Terrain3D texture slots in one asset file
-	terrain.assets = load("res://assets/materials/terrain3d/assets/all_zones.tres")
+	terrain.assets = load("res://assets/materials/terrain3d/assets/beach_strip.tres")
 	terrain.material.world_background = Terrain3DMaterial.NONE
 	terrain.material.auto_shader_enabled = true
 	terrain.material.set_shader_param("auto_slope", 10)
@@ -64,8 +64,7 @@ func _ready() -> void:
 
 	var env := WorldEnvironment.new()
 	var e := Environment.new()
-	var pano := PanoramaSkyMaterial.new()
-	pano.panorama = load("res://assets/sky/qwantani_noon_puresky_2k.hdr")
+	var pano := ProceduralSkyMaterial.new()
 	var sky := Sky.new()
 	sky.sky_material = pano
 	e.sky = sky

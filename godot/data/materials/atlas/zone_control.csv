@@ -1,0 +1,16 @@
+district,base_set,base_index,overlay_set,overlay_index,blend,km2
+DOWNTOWN,Road007,0,Ground092A,1,0.3,1.4
+MIDTOWN,Ground093C,2,Road007,0,0.3,0.5
+CENTRAL_RES,Road009C,5,park_sand,3,0.3,0.3
+WEST_RES,Road007,0,park_sand,3,0.3,1.0
+BEACH_STRIP,sand_01,7,damp_beach_sand_02,8,0.45,0.2
+CITY_HILLS,Rock051,11,Ground031,12,0.3,2.4
+SUBURBS,Ground068,6,park_sand,3,0.3,1.8
+FARMLAND,Ground104,16,Ground068,6,0.3,8.7
+PORT,Ground092A,1,Ground061,4,0.3,1.0
+INDUSTRIAL,Ground048,17,Ground031,12,0.3,1.0
+DESERT_VILLAGE,Ground057,18,Rock029,13,0.3,0.7
+NW_COASTAL_TOWN,Ground057,18,Road013A,15,0.3,0.9
+COASTAL_HWY,Asphalt025C,21,Ground061,4,0.15,1.9
+DIRT_AIRSTRIP,Ground048,17,Ground061,4,0.3,0.3
+WILD (empty land),Ground109,19,Rock063,14,0.5,41.4

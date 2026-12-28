@@ -1,0 +1,76 @@
+{
+ "note": "district cells + areas; positions from plan sheet badges; boundaries organic",
+ "land_cells": 135160,
+ "districts": {
+  "PORT": {
+   "cells": 2574,
+   "km2": 1.0,
+   "plan_km2": 1.0
+  },
+  "INDUSTRIAL": {
+   "cells": 2574,
+   "km2": 1.0,
+   "plan_km2": 1.0
+  },
+  "DOWNTOWN": {
+   "cells": 3603,
+   "km2": 1.4,
+   "plan_km2": 1.4
+  },
+  "MIDTOWN": {
+   "cells": 1287,
+   "km2": 0.5,
+   "plan_km2": 0.5
+  },
+  "CENTRAL_RES": {
+   "cells": 772,
+   "km2": 0.3,
+   "plan_km2": 0.3
+  },
+  "WEST_RES": {
+   "cells": 2574,
+   "km2": 1.0,
+   "plan_km2": 1.0
+  },
+  "BEACH_STRIP": {
+   "cells": 515,
+   "km2": 0.2,
+   "plan_km2": 0.2
+  },
+  "CITY_HILLS": {
+   "cells": 6177,
+   "km2": 2.4,
+   "plan_km2": 2.4
+  },
+  "SUBURBS": {
+   "cells": 4633,
+   "km2": 1.8,
+   "plan_km2": 1.8
+  },
+  "FARMLAND": {
+   "cells": 22392,
+   "km2": 8.7,
+   "plan_km2": 8.7
+  },
+  "COASTAL_HWY": {
+   "cells": 4890,
+   "km2": 1.9,
+   "plan_km2": 1.9
+  },
+  "DESERT_VILLAGE": {
+   "cells": 1802,
+   "km2": 0.7,
+   "plan_km2": 0.7
+  },
+  "DIRT_AIRSTRIP": {
+   "cells": 772,
+   "km2": 0.3,
+   "plan_km2": 0.3
+  },
+  "NW_COASTAL_TOWN": {
+   "cells": 2316,
+   "km2": 0.9,
+   "plan_km2": 0.9
+  }
+ }
+}

@@ -17,12 +17,12 @@
   ],
   "fov_deg": 60.0,
   "resolution": [
-    480.0,
-    270.0
+    640.0,
+    360.0
   ],
   "shot": "res://capture_lowangle.png",
   "terrain_source": "data/dem/island_heightmap_16bit_carved.png (Copernicus GLO-30, carved) + land floor from the plan mask",
-  "time_utc": "2026-12-28T11:57:07",
+  "time_utc": "2026-12-28T12:00:50",
   "world": {
     "island_m": [
       9720.0,

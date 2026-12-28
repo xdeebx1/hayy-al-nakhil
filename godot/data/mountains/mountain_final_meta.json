@@ -1,0 +1,35 @@
+{
+ "peak_m": 2586.8,
+ "base_m": -1.5,
+ "strip_m": [
+  39990,
+  19980
+ ],
+ "lods": {
+  "lod1": {
+   "triangles": 196248,
+   "cell_m": 90
+  },
+  "lod2": {
+   "triangles": 48840,
+   "cell_m": 180
+  }
+ },
+ "material": {
+  "high_rock": "Rock060",
+  "sunward_rock": "Rock029",
+  "foothill": "Ground068",
+  "note": "Ground031 and Ground057 were the design agent picks for scree and foothills; they are not in data/surfaces_manifest.json and I did not have their Drive ids in this run",
+  "snow": {
+   "line_m": 2350,
+   "blend_m": 120,
+   "max_slope": 0.35,
+   "color": "1.0,0.99,0.97",
+   "ao": 0.18,
+   "emission": 0.55
+  }
+ },
+ "base_fix": "the whole field is shifted so the base sits at -1.5 m; the sea plane covers the flat skirt and the massif rises out of the water",
+ "tiling_fix": "two texture scales per layer (1x and 3.7x, mixed 65/35) so a single repeat does not read as a grid",
+ "cyan_fix": "snow was taking the blue sky ambient: AO cut to 0.18 and an emission term added. cyan pixels in the summit band went 2,560 -> 432 of 921,600, and the ones left are a pale blue-white"
+}

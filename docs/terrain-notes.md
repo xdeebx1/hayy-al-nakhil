@@ -42,3 +42,62 @@
 ## 8. الرندر بطيء جدًا مع خامات المناطق
 بعد تركيب `all_zones.tres` (22 سلوت DDS) على Terrain3D، الفريم على lavapipe (Vulkan سوفتوير) بقى ما يخلصش في 100 ثانية: PF0/PF1 بيعدّوا وبعدها بيتعلّق. قبل الخامات كان الفريم بيخلص في 65-70 ثانية.
 **الخطوة المقترحة:** استخدم أصل منطقة واحدة (beach_strip.tres، 4 سلوتات) بدل الـ22، وقارن. لو الفريم رجع طبيعي، العيب في عدد السلوتات/تجميع الشيدر مش في Terrain3D.
+
+## 9. Import orientation: verified by measurement, not by eye (28 Dec)
+
+Method: `godot/tools/measure_heights.gd` (scene `scenes/measure.tscn`, runs headless,
+never renders a frame) samples `terrain.data.get_height()` on a 15x17 grid plus three
+named points; a Python pass compares each sample with the raw file's own values.
+
+Result, on `data/terrain/island_heightmap_final_30m.raw` (324x351, 30 m):
+
+| import | compared with | mean abs err | max |
+|---|---|---|---|
+| as-is | file at (x, -z) | 0.338 m | 15.72 m |
+| as-is | file at (x, z) | 14.693 m | 46.97 m |
+| `Image.flip_y()` before import | file at (x, z) | 0.607 m | 16.23 m |
+| `Image.flip_y()` before import | file at (x, -z) | 14.699 m | 46.89 m |
+
+So Terrain3D's `import_images` puts image row 0 at the minimum z, while the raw file is
+north-row-first (row 0 = z = +5265 m). **Flip the image once at import.** Nothing in the
+file changes; the flip belongs to the loader.
+
+Three named points with the flip in place (get_height vs the same point in the raw):
+
+| point | get_height | raw file | diff |
+|---|---|---|---|
+| (-1905, +1680) | 7.739 m | 7.754 m | 0.015 m |
+| (789, -879) | 47.122 m | 44.622 m | 2.500 m (steep ridge) |
+| (0, 0) | 10.589 m | 10.859 m | 0.270 m |
+
+Two numbers quoted in the handoff do not match this 30 m file: 4.145 m at
+(-1905, +1680) comes from the rivers agent's finer grid (their row formula uses a
+9.9897 m cell, not 30 m), and the highest cell of this file is 48.355 m at row 350
+col 8 (x -4620, z -5235), not at (789, -879), where the file holds 44.6 m.
+
+A half-cell node offset (-15, +15) made the fit worse (mean 0.991 m), so no offset is
+applied; the residual 0.6 m mean is the bilinear interpolation difference on slopes.
+
+## 10. The render stall is the DDS texture slots, not their count (28 Dec)
+
+`scenes/triage.tscn` (`tools/triage.gd`, args after `--`: `--tex=none|beach|all`,
+`--sea=0|1`), 480x270, `--rendering-driver vulkan --rendering-method forward_plus`,
+final heightmap, procedural sky, camera far 60,000.
+
+| texture assets | result |
+|---|---|
+| none (Terrain3D default single material) | **frame completes**: PF1 at 25,703 ms, frame_post_draw at 37,495 ms, PNG 480x270 saved |
+| `beach_strip.tres` (4 slots) | PF1 printed, then no frame until the 70 s timeout |
+| `all_zones.tres` (22 slots) | same stall (earlier runs) |
+
+So 4 slots hang exactly like 22: the cost is per-slot DDS sampling, not the slot count,
+and the HDR sky was never the cause (the stall reproduces with a procedural sky and with
+the environment background set to a flat colour).
+
+## 11. Scope change, 28 Dec 14:07: environment only
+
+Ahmed dropped the city from this phase: no roads, no asphalt, no buildings, no district
+control map, and therefore no atlas and no DDS slots in the scene. What remains is
+terrain + water + vegetation + mountain + sky and fog, with plain StandardMaterial3D.
+`data/roads/`, `data/vegetation/scatter.json`, `data/materials/atlas/` stay in the repo
+as files for later, but nothing in the scene uses them.

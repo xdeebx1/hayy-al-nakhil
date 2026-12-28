@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://mountain_layers.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/rock_uv_per_m = 0.005
+shader_parameter/sand_uv_per_m = 0.004
+shader_parameter/slope_rock = 0.42
+shader_parameter/slope_soft = 0.18
+shader_parameter/snow_line_m = 1900.0
+shader_parameter/snow_blend_m = 260.0
+shader_parameter/snow_max_slope = 0.35

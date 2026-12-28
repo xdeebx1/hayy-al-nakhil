@@ -1,0 +1,121 @@
+{
+ "districts": [
+  {
+   "district": 10,
+   "key": "FARMLAND",
+   "json": "district_10_roads.json",
+   "bin": "district_10_roads.bin",
+   "streets": 20,
+   "vertices": 90834,
+   "triangles": 90394
+  },
+  {
+   "district": 11,
+   "key": "COASTAL_HWY",
+   "json": "district_11_roads.json",
+   "bin": "district_11_roads.bin",
+   "streets": 2,
+   "vertices": 11366,
+   "triangles": 11322
+  },
+  {
+   "district": 12,
+   "key": "DESERT_VILLAGE",
+   "json": "district_12_roads.json",
+   "bin": "district_12_roads.bin",
+   "streets": 8,
+   "vertices": 13580,
+   "triangles": 13404
+  },
+  {
+   "district": 14,
+   "key": "NW_COASTAL_TOWN",
+   "json": "district_14_roads.json",
+   "bin": "district_14_roads.bin",
+   "streets": 12,
+   "vertices": 25210,
+   "triangles": 24990
+  },
+  {
+   "district": 1,
+   "key": "PORT",
+   "json": "district_1_roads.json",
+   "bin": "district_1_roads.bin",
+   "streets": 13,
+   "vertices": 29746,
+   "triangles": 29460
+  },
+  {
+   "district": 2,
+   "key": "INDUSTRIAL",
+   "json": "district_2_roads.json",
+   "bin": "district_2_roads.bin",
+   "streets": 22,
+   "vertices": 28138,
+   "triangles": 27696
+  },
+  {
+   "district": 3,
+   "key": "DOWNTOWN",
+   "json": "district_3_roads.json",
+   "bin": "district_3_roads.bin",
+   "streets": 35,
+   "vertices": 68606,
+   "triangles": 67906
+  },
+  {
+   "district": 4,
+   "key": "MIDTOWN",
+   "json": "district_4_roads.json",
+   "bin": "district_4_roads.bin",
+   "streets": 22,
+   "vertices": 32658,
+   "triangles": 32250
+  },
+  {
+   "district": 5,
+   "key": "CENTRAL_RES",
+   "json": "district_5_roads.json",
+   "bin": "district_5_roads.bin",
+   "streets": 21,
+   "vertices": 23840,
+   "triangles": 23378
+  },
+  {
+   "district": 6,
+   "key": "WEST_RES",
+   "json": "district_6_roads.json",
+   "bin": "district_6_roads.bin",
+   "streets": 30,
+   "vertices": 65506,
+   "triangles": 64846
+  },
+  {
+   "district": 7,
+   "key": "BEACH_STRIP",
+   "json": "district_7_roads.json",
+   "bin": "district_7_roads.bin",
+   "streets": 6,
+   "vertices": 6732,
+   "triangles": 6600
+  },
+  {
+   "district": 8,
+   "key": "CITY_HILLS",
+   "json": "district_8_roads.json",
+   "bin": "district_8_roads.bin",
+   "streets": 20,
+   "vertices": 74206,
+   "triangles": 73766
+  },
+  {
+   "district": 9,
+   "key": "SUBURBS",
+   "json": "district_9_roads.json",
+   "bin": "district_9_roads.bin",
+   "streets": 23,
+   "vertices": 58524,
+   "triangles": 58060
+  }
+ ]
+}
