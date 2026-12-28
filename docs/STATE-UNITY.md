@@ -60,3 +60,19 @@ Drive upload cap: **25 MB per file** (the tool refuses more) — split anything 
 5. placement.json for districts 3 and 7 only (445 + 25 = 470 buildings), from manifest footprints, street grid, deterministic seed.
 6. Unity project: Scripts (PlayerController grounded on the heightfield + slope alignment, CameraRig, DayNight), Editor/BuildCity.cs bake tool, README in Arabic.
 7. Compile-check the C# with dotnet + Unity stubs; validate every JSON/data file; commit + push.
+
+## GitHub (in progress, 28 Dec 11:25)
+- Repo created: https://github.com/xdeebx1/hayy-al-nakhil — PUBLIC, on his account, owner xdeebx1. Empty (nothing pushed yet).
+- Sudo mode was satisfied with an email code read from his Gmail (the vault has no TOTP setup key for the GitHub login).
+- Fine-grained PAT page state: name "hayy-al-nakhil-push", expiration 60 days (Feb 26 2027), resource owner xdeebx1, repository access "Only select repositories" -> hayy-al-nakhil selected. REMAINING: add repository permission "Contents: Read and write" (Metadata read-only is auto-added), then Generate token.
+- Token must go straight into the vault (`tools vault create --kind login --name 'GitHub token - hayy-al-nakhil' --sites github.com`, password = token, never printed) and then be used for the push.
+- Browser lease L-lycalpxr57hxxl6gjxelllk2fbbxihbb on config-h, tab 1, expires ~15:23 EET; release it after the push and report the site outcome.
+- Push command: git remote add origin https://xdeebx1:<token>@github.com/xdeebx1/hayy-al-nakhil.git (or use a credential file), git push -u origin main. Never write the token into a tracked file.
+
+## Environment requirements accumulated (all still to build)
+- Real Terrain from a real DEM (Copernicus 30 m / SRTM) conformed to the plan; coastline from the plan.
+- 2K PBR surface sets as terrain layers by district character (sand on desert/beach, rock+scree on hills/mountain, asphalt/road on streets, soil/grass in farmland).
+- Volumetric river: channel carved into terrain, water with depth, depth-based colour, refraction, reflection of sky/buildings, foam/turbulence at banks and rocks, single flow direction with moving normals. Algae: green-brown on stones/banks at the waterline, wet rock, scum line where flow slows, blended not decalled.
+- Sky and clouds from his downloaded sky folders (not a shader gradient), realistic sun arc, colour temperature, shadows, reflections on water/glass/wet surfaces, night lighting from lamps/windows/signs, dark night sky.
+- Vegetation by district: palms on the corniche/coast, broadleaf in suburbs/west residential, crops and scrub in farmland, rock and sparse scrub on hills; industrial has no greenery.
+- Asset coverage table in the repo: every texture set and plant model -> district/surface where used; anything unplaceable listed with the reason.
