@@ -369,7 +369,7 @@ void accumulate_material(vec3 base_ddx, vec3 base_ddy, const mat3 TNB, const flo
 		alb.rgb *= _texture_color_array[id].rgb;
 		nrm.a = clamp(nrm.a + _texture_roughness_mod_array[id], 0., 1.);
 		// Unpack and rotate normal map.
-		nrm.xyz = fma(nrm.xyz, vec3(2.0), vec3(-1.0));
+		nrm.xyz = fma(nrm.xzy, vec3(2.0), vec3(-1.0));
 		float ao = length(nrm.xyz) * 2.0 - 1.0;
 		ao = mix(ao * ao * _texture_ao_strength_array[id] + 1.0 - _texture_ao_strength_array[id], 1.0, alb.a * alb.a);
 		nrm.xyz = normalize(nrm.xyz);
@@ -414,7 +414,7 @@ void accumulate_material(vec3 base_ddx, vec3 base_ddy, const mat3 TNB, const flo
 		alb.rgb *= _texture_color_array[id].rgb;
 		nrm.a = clamp(nrm.a + _texture_roughness_mod_array[id], 0., 1.);
 		// Unpack and rotate normal map.
-		nrm.xyz = fma(nrm.xyz, vec3(2.0), vec3(-1.0));
+		nrm.xyz = fma(nrm.xzy, vec3(2.0), vec3(-1.0));
 		float ao = length(nrm.xyz) * 2.0 - 1.0;
 		ao = mix(ao * ao * _texture_ao_strength_array[id] + 1.0 - _texture_ao_strength_array[id], 1.0, alb.a * alb.a);
 		nrm.xyz = normalize(nrm.xyz);
