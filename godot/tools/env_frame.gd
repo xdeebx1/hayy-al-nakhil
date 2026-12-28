@@ -18,6 +18,7 @@ func _ready() -> void:
 	var eye := 1.7
 	var fogmode := "game"
 	var sunside := "behind"
+	var seafrom := "1"
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--q="): q = a.substr(4)
 		elif a.begins_with("--shot="): shot = a.substr(7)
@@ -29,11 +30,14 @@ func _ready() -> void:
 		elif a.begins_with("--eye="): eye = float(a.substr(6))
 		elif a.begins_with("--fog="): fogmode = a.substr(6)
 		elif a.begins_with("--sun="): sunside = a.substr(6)
+		elif a.begins_with("--sea="): seafrom = a.substr(6)
 	print("ENV q=", q, " shot=", shot, " cam=", cam_xz, " yaw=", yaw, " pitch=", pitch)
 
 	_build_terrain()
-	_build_sea()
-	_build_palms(cam_xz)
+	if seafrom != "0":
+		_build_sea()
+	if seafrom != "0":
+		_build_palms(cam_xz)
 	_build_light(q, fogmode)
 
 	var cam := Camera3D.new()
