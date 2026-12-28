@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dmpmg1oiq3oy2"
+
+[deps]
+
+files=["res://data/materials/atlas/zone_control.base.translation", "res://data/materials/atlas/zone_control.base.translation", "res://data/materials/atlas/zone_control.overlay.translation", "res://data/materials/atlas/zone_control.overlay.translation", "res://data/materials/atlas/zone_control.blend.translation", "res://data/materials/atlas/zone_control.km2.translation"]
+
+source_file="res://data/materials/atlas/zone_control.csv"
+dest_files=["res://data/materials/atlas/zone_control.base.translation", "res://data/materials/atlas/zone_control.base.translation", "res://data/materials/atlas/zone_control.overlay.translation", "res://data/materials/atlas/zone_control.overlay.translation", "res://data/materials/atlas/zone_control.blend.translation", "res://data/materials/atlas/zone_control.km2.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

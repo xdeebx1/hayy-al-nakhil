@@ -1,0 +1,73 @@
+{
+ "atlas": {
+  "albedo": "nature_albedo.dds",
+  "normal": "nature_normal.dds",
+  "grid": [
+   3,
+   2
+  ],
+  "tile_px": 512
+ },
+ "sets": [
+  {
+   "index": 0,
+   "role": "dry_sand",
+   "texture_set": "sand_01",
+   "tile_m": 6,
+   "uv_scale": 0.1667,
+   "albedo_height": "sand_01_albedo_height.dds",
+   "normal_rough": "sand_01_normal_rough.dds",
+   "bytes": 699360
+  },
+  {
+   "index": 1,
+   "role": "wet_sand",
+   "texture_set": "damp_beach_sand_02",
+   "tile_m": 6,
+   "uv_scale": 0.1667,
+   "albedo_height": "damp_beach_sand_02_albedo_height.dds",
+   "normal_rough": "damp_beach_sand_02_normal_rough.dds",
+   "bytes": 699360
+  },
+  {
+   "index": 2,
+   "role": "rock",
+   "texture_set": "Rock051",
+   "tile_m": 5,
+   "uv_scale": 0.2,
+   "albedo_height": "Rock051_albedo_height.dds",
+   "normal_rough": "Rock051_normal_rough.dds",
+   "bytes": 699360
+  },
+  {
+   "index": 3,
+   "role": "gravel",
+   "texture_set": "Ground109",
+   "tile_m": 6,
+   "uv_scale": 0.1667,
+   "albedo_height": "Ground109_albedo_height.dds",
+   "normal_rough": "Ground109_normal_rough.dds",
+   "bytes": 699360
+  },
+  {
+   "index": 4,
+   "role": "dirt",
+   "texture_set": "Ground104",
+   "tile_m": 7,
+   "uv_scale": 0.1429,
+   "albedo_height": "Ground104_albedo_height.dds",
+   "normal_rough": "Ground104_normal_rough.dds",
+   "bytes": 699360
+  },
+  {
+   "index": 5,
+   "role": "scrub",
+   "texture_set": "Ground068",
+   "tile_m": 5,
+   "uv_scale": 0.2,
+   "albedo_height": "Ground068_albedo_height.dds",
+   "normal_rough": "Ground068_normal_rough.dds",
+   "bytes": 699360
+  }
+ ]
+}

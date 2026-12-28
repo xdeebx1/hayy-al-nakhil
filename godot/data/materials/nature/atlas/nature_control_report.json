@@ -1,0 +1,12 @@
+{
+ "classes": {
+  "dry_sand": 0.013,
+  "wet_sand": 0.029,
+  "rock": 0.018,
+  "gravel": 0.082,
+  "dirt": 0.286,
+  "scrub": 0.572
+ },
+ "rule": "wet sand h<1.5 m | dry sand h<4.5 m | rock slope>=8 deg | gravel slope>=4 deg | scrub h>8 m and slope<4.5 deg | dirt the rest, broken up with 2-octave noise",
+ "source": "DEM data_dem_island_heightmap_f32_30m.raw (30 m, max 48.35 m)"
+}

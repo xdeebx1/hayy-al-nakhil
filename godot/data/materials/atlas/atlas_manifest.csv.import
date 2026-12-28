@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bpr7erna1nnbv"
+
+[deps]
+
+files=["res://data/materials/atlas/atlas_manifest.set.translation", "res://data/materials/atlas/atlas_manifest.col.translation", "res://data/materials/atlas/atlas_manifest.row.translation", "res://data/materials/atlas/atlas_manifest.u0.translation", "res://data/materials/atlas/atlas_manifest.v0.translation", "res://data/materials/atlas/atlas_manifest.du.translation", "res://data/materials/atlas/atlas_manifest.dv.translation"]
+
+source_file="res://data/materials/atlas/atlas_manifest.csv"
+dest_files=["res://data/materials/atlas/atlas_manifest.set.translation", "res://data/materials/atlas/atlas_manifest.col.translation", "res://data/materials/atlas/atlas_manifest.row.translation", "res://data/materials/atlas/atlas_manifest.u0.translation", "res://data/materials/atlas/atlas_manifest.v0.translation", "res://data/materials/atlas/atlas_manifest.du.translation", "res://data/materials/atlas/atlas_manifest.dv.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,7 @@
+index,role,texture_set,tile_m,uv_scale,albedo_height,normal_rough,bytes
+0,dry_sand,sand_01,6,0.1667,sand_01_albedo_height.dds,sand_01_normal_rough.dds,699360
+1,wet_sand,damp_beach_sand_02,6,0.1667,damp_beach_sand_02_albedo_height.dds,damp_beach_sand_02_normal_rough.dds,699360
+2,rock,Rock051,5,0.2,Rock051_albedo_height.dds,Rock051_normal_rough.dds,699360
+3,gravel,Ground109,6,0.1667,Ground109_albedo_height.dds,Ground109_normal_rough.dds,699360
+4,dirt,Ground104,7,0.1429,Ground104_albedo_height.dds,Ground104_normal_rough.dds,699360
+5,scrub,Ground068,5,0.2,Ground068_albedo_height.dds,Ground068_normal_rough.dds,699360

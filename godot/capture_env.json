@@ -1,0 +1,41 @@
+{
+  "area": "environment frame: terrain + sea + mountain + golden hour sky",
+  "camera_position": [
+    -800.0,
+    2405.81713867188,
+    2400.0
+  ],
+  "camera_rotation_deg": [
+    -27.9999980926514,
+    174.999984741211,
+    0.0
+  ],
+  "fov_deg": 62.0,
+  "pitch_deg": -28.0,
+  "resolution": [
+    1600.0,
+    900.0
+  ],
+  "shot": "res://capture_env.png",
+  "sun": {
+    "azimuth_deg": -95.0,
+    "color": [
+      1.0,
+      0.72,
+      0.42
+    ],
+    "elevation_deg": 12.0,
+    "energy": 2.2
+  },
+  "terrain_source": "data/terrain/island_heightmap_final_30m.raw (north row first, flipped once at import)",
+  "time_utc": "2026-12-28T12:31:30",
+  "world": {
+    "island_m": [
+      9720.0,
+      10530.0
+    ],
+    "metres_per_heightmap_px": 30.0,
+    "sea_level_y": 0.0
+  },
+  "yaw_deg": 175.0
+}
