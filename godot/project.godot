@@ -1,0 +1,12 @@
+config_version=5
+
+[application]
+config/name="حيّ النخيل"
+config/description="Island city rebuilt from the zoning plan with a real DEM, downloaded model library only."
+run/main_scene="res://scenes/world.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/anisotropic_filtering_level=2

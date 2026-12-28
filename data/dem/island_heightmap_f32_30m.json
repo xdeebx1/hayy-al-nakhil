@@ -1,0 +1,10 @@
+{
+  "width": 324,
+  "height": 351,
+  "dtype": "float32",
+  "order": "row-major, north row first",
+  "metres_per_px": 30.0,
+  "min_m": 0.0,
+  "max_m": 48.35,
+  "source": "data/dem/island_heightmap_16bit.png downsampled 3x (10 m -> 30 m)"
+}
