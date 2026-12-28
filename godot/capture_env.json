@@ -28,7 +28,7 @@
     "energy": 2.2
   },
   "terrain_source": "data/terrain/island_heightmap_final_30m.raw (north row first, flipped once at import)",
-  "time_utc": "2026-12-28T13:05:42",
+  "time_utc": "2026-12-28T13:09:44",
   "world": {
     "island_m": [
       9720.0,

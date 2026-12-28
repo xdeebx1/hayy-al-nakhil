@@ -93,6 +93,7 @@ func _build_terrain() -> void:
 	terrain.assets = _sand_assets()
 	terrain.material.world_background = Terrain3DMaterial.NONE
 	terrain.material.macro_variation_enabled = false   # bisect: true stalled the frame
+	terrain.material.dual_scaling_enabled = false      # Terrain3DTextureAsset has no uv2_scale in 1.1.0, so this cannot break the tiling
 	var world_w: float = w * mpp
 	var world_h: float = h * mpp
 	terrain.data.import_images([img, null, null], Vector3(-world_w * 0.5, 0.0, -world_h * 0.5), 0.0, 1.0)
@@ -243,11 +244,11 @@ func _build_light(q: String, fogmode: String) -> void:
 	var env := WorldEnvironment.new()
 	var e := Environment.new()
 	var pano := ProceduralSkyMaterial.new()
-	pano.sky_top_color = Color(0.25, 0.40, 0.62)
-	pano.sky_horizon_color = Color(0.95, 0.66, 0.38)
+	pano.sky_top_color = Color(0.20, 0.38, 0.66)
+	pano.sky_horizon_color = Color(0.78, 0.85, 0.93)
 	pano.sky_curve = 0.12
-	pano.ground_bottom_color = Color(0.20, 0.16, 0.13)
-	pano.ground_horizon_color = Color(0.80, 0.55, 0.32)
+	pano.ground_bottom_color = Color(0.30, 0.28, 0.24)
+	pano.ground_horizon_color = Color(0.62, 0.60, 0.54)
 	pano.sun_angle_max = 8.0
 	pano.sun_curve = 0.08
 	var sky := Sky.new()
@@ -266,11 +267,11 @@ func _build_light(q: String, fogmode: String) -> void:
 	e.glow_intensity = 0.35
 	e.glow_bloom = 0.06
 	e.fog_enabled = true
-	e.fog_light_color = Color(0.62, 0.42, 0.28)
+	e.fog_light_color = Color(0.930, 0.890, 0.750)   # noon fog from the approved table
 	e.fog_light_energy = 0.9
 	e.fog_density = 0.0
 	e.fog_aerial_perspective = 0.90
-	e.fog_sky_affect = 0.30
+	e.fog_sky_affect = 0.25
 	e.fog_sun_scatter = 0.15
 	if fogmode == "game":
 		e.fog_depth_begin = 50.0
