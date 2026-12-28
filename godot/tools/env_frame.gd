@@ -48,9 +48,9 @@ func _ready() -> void:
 	print("CAM pos=", cam.global_position, " ground=", gy, " eye=", eye)
 
 	var light := DirectionalLight3D.new()
-	light.rotation_degrees = Vector3(-30.0, 90.0, 0.0) if sunside == "behind" else Vector3(-12.0, -95.0, 0.0)
-	light.light_color = Color(1.0, 0.81, 0.37)
-	light.light_energy = 1.1
+	light.rotation_degrees = Vector3(-81.6, 90.0, 0.0) if sunside == "behind" else Vector3(-12.0, -95.0, 0.0)
+	light.light_color = Color(1.000, 0.957, 0.851)   # Matruh 21 June 12:00, sun at 81.6 deg
+	light.light_energy = 1.1   # sky agent: the panorama has no sun disc, so the sun energy stays at 1.1
 	light.shadow_enabled = true
 	light.directional_shadow_max_distance = 400.0
 	light.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
@@ -88,6 +88,7 @@ func _build_terrain() -> void:
 	terrain.free_editor_textures = false
 	terrain.assets = _sand_assets()
 	terrain.material.world_background = Terrain3DMaterial.NONE
+	terrain.material.macro_variation_enabled = false   # bisect: true stalled the frame
 	var world_w: float = w * mpp
 	var world_h: float = h * mpp
 	terrain.data.import_images([img, null, null], Vector3(-world_w * 0.5, 0.0, -world_h * 0.5), 0.0, 1.0)
@@ -107,7 +108,7 @@ func _sand_assets() -> Terrain3DAssets:
 	t.normal_texture = ImageTexture.create_from_image(nor)
 	t.roughness = 0.88
 	t.albedo_color = Color(1.10, 1.14, 1.22)   # atlas dry-sand albedo #a5956f sits 21-25% under #d1c8af; this closes part of it without touching exposure
-	t.uv_scale = 1.7
+	t.uv_scale = 3.0
 	t.normal_depth = 0.22
 	var arr: Array[Terrain3DTextureAsset] = []
 	arr.resize(32)
@@ -118,7 +119,7 @@ func _sand_assets() -> Terrain3DAssets:
 	return a
 
 func _build_sea() -> void:
-	var mesh: Mesh = load("res://data/terrain/sea_surface_30m.obj")
+	var mesh: Mesh = load("res://data/terrain/sea_surface_approved.obj")
 	if mesh == null:
 		push_error("sea mesh missing")
 		return
@@ -170,6 +171,8 @@ func _build_palms(around: Vector2) -> void:
 			var h: float = 9.0 * float(p["scale"])
 			var w: float = h * 0.95
 			var gy: float = terrain.data.get_height(Vector3(float(p["x"]), 0.0, float(p["z"])))
+			if gy < 1.0:
+				continue
 			var b := Basis(Vector3.UP, deg_to_rad(float(p["yaw"]))).scaled(Vector3(w, h, w))
 			mm.set_instance_transform(i, Transform3D(b, Vector3(float(p["x"]), gy + h * 0.5, float(p["z"]))))
 		mm.custom_aabb = AABB(Vector3(around.x - 2000.0, -100.0, around.y - 2000.0), Vector3(4000.0, 4000.0, 4000.0))

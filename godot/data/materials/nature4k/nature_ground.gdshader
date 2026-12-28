@@ -16,7 +16,7 @@ uniform sampler2D control : filter_nearest, repeat_disable;
 uniform sampler2D nature_detail : hint_normal, filter_linear_mipmap, repeat_enable;
 
 uniform vec2 grid = vec2(3.0, 2.0);
-uniform float tile_metres : hint_range(0.5, 64.0) = 6.0;
+uniform float tile_metres : hint_range(0.5, 64.0) = 3.0;
 uniform float control_world_size : hint_range(10.0, 40000.0) = 9700.0;
 uniform vec2 control_origin = vec2(0.0, 0.0);
 uniform float normal_depth : hint_range(0.0, 3.0) = 1.0;
@@ -35,7 +35,7 @@ uniform vec3 tint_a : source_color = vec3(0.86, 0.90, 0.72);  // pale green
 uniform vec3 tint_b : source_color = vec3(1.04, 0.96, 0.72);  // pale yellow
 
 // detail grain (normal RGB, roughness A)
-uniform float detail_metres : hint_range(0.1, 4.0) = 0.75;
+uniform float detail_metres : hint_range(0.1, 4.0) = 1.5;
 uniform float detail_normal : hint_range(0.0, 2.0) = 1.0;
 uniform float detail_albedo : hint_range(0.0, 0.4) = 0.08;
 uniform float detail_rough : hint_range(0.0, 0.3) = 0.05;
@@ -123,9 +123,9 @@ void fragment() {
 	float fade = 1.0 - smoothstep(detail_fade_near, detail_fade_far, dcam);
 	if (fade > 0.001) {
 		vec4 D = texture(nature_detail, v_wpos.xz / detail_metres);
-		vec3 dn = D.rgb * 2.0 - 1.0;
+		vec2 dn = D.rg * 2.0 - 1.0;                     // RG = detail normal xy (contrast boosted on build)
 		NORMAL = normalize(NORMAL + vec3(dn.x, 0.0, dn.y) * detail_normal * fade);
-		float grain = dot(D.rgb, vec3(0.299, 0.587, 0.114));
+		float grain = D.b;                              // B = grain for albedo breakup
 		ALBEDO *= 1.0 + (grain - 0.5) * 2.0 * detail_albedo * fade;
 		ROUGHNESS = clamp(ROUGHNESS + (D.a - 0.5) * 2.0 * detail_rough * fade, 0.05, 1.0);
 	}

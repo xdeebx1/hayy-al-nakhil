@@ -13,8 +13,8 @@
   "fov_deg": 62.0,
   "pitch_deg": -2.0,
   "resolution": [
-    1280.0,
-    720.0
+    640.0,
+    360.0
   ],
   "shot": "res://capture_env.png",
   "sun": {
@@ -28,7 +28,7 @@
     "energy": 2.2
   },
   "terrain_source": "data/terrain/island_heightmap_final_30m.raw (north row first, flipped once at import)",
-  "time_utc": "2026-12-28T12:42:16",
+  "time_utc": "2026-12-28T12:55:49",
   "world": {
     "island_m": [
       9720.0,

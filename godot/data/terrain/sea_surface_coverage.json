@@ -1,0 +1,10 @@
+{
+  "terrain_sha256": "1d77e44adac807e0dc2d28809e2a60de585cf5a58af3e3ceb4a95be0808a09fc",
+  "sea_mesh_sha256": "71e018029ab57c4e8b9b7ae633a3dba3b3131789c060d763a27ed2374ecee281",
+  "width": 324,
+  "height": 351,
+  "water_cells": 56916,
+  "land_cells": 56134,
+  "source_mesh_covered_water_cells": 54576,
+  "source_mesh_covered_land_cells_before_height_mask": 1024
+}
