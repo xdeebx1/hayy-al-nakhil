@@ -6,5 +6,6 @@
   "metres_per_px": 30.0,
   "min_m": 0.0,
   "max_m": 48.35,
-  "source": "data/dem/island_heightmap_16bit.png downsampled 3x (10 m -> 30 m)"
+  "source": "data/dem/island_heightmap_16bit_carved.png (carved by the channels agent, 28 Dec 2026), downsampled 3x from the 10 m grid",
+  "carve": "3891 cells changed vs the uncarved DEM, all lowered, deepest cut 5.77 m; 0 cells raised (verified here by differencing the two PNGs)"
 }
