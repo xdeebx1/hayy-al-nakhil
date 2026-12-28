@@ -1,0 +1,132 @@
+{
+ "mountain_1c2983644d6243f7993c3d8cbd11fe0d": {
+  "aabb": [
+   0.912960052490234,
+   0.727772295475006,
+   0.818422973155975
+  ],
+  "loaded": true,
+  "materials": 1,
+  "meshes": 1
+ },
+ "mountain_92ef3a61d1244e8186b4129b56e2c83d": {
+  "aabb": [
+   0.0829386115074158,
+   0.047710083425045,
+   0.079708456993103
+  ],
+  "loaded": true,
+  "materials": 1,
+  "meshes": 1
+ },
+ "mountain_e78e91b2ca494e419c05c3384c0a5b17": {
+  "aabb": [
+   0.581800878047943,
+   0.0675951689481735,
+   0.581781268119812
+  ],
+  "loaded": true,
+  "materials": 4,
+  "meshes": 9
+ },
+ "mountain_eb4f6dc9d4e3455ea3435385faf58b60": {
+  "aabb": [
+   3.74899315834045,
+   0.745288252830505,
+   2.75966596603394
+  ],
+  "loaded": true,
+  "materials": 4,
+  "meshes": 8
+ },
+ "residential_09dafab2": {
+  "aabb": [
+   29.8870735168457,
+   28.3143100738525,
+   33.8652992248535
+  ],
+  "loaded": true,
+  "materials": 23,
+  "meshes": 1082
+ },
+ "residential_19ad4676": {
+  "aabb": [
+   62.2560958862305,
+   39.9025535583496,
+   36.3338050842285
+  ],
+  "loaded": true,
+  "materials": 20,
+  "meshes": 521
+ },
+ "residential_6ddd4636": {
+  "aabb": [
+   64.2667770385742,
+   40.7058181762695,
+   56.1393623352051
+  ],
+  "loaded": true,
+  "materials": 16,
+  "meshes": 879
+ },
+ "residential_d4959af1": {
+  "aabb": [
+   49.0983505249023,
+   44.7408676147461,
+   88.3254089355469
+  ],
+  "loaded": true,
+  "materials": 15,
+  "meshes": 18
+ },
+ "residential_f0ed2eeb": {
+  "aabb": [
+   42.2517013549805,
+   44.7408676147461,
+   49.3046836853027
+  ],
+  "loaded": true,
+  "materials": 14,
+  "meshes": 1084
+ },
+ "shop_awning_e8720eef": {
+  "aabb": [
+   4.00804948806763,
+   0.409753799438477,
+   1.21811485290527
+  ],
+  "loaded": true,
+  "materials": 1,
+  "meshes": 1
+ },
+ "store_front_from_nig": {
+  "aabb": [
+   32.8591156005859,
+   9.24749851226807,
+   20.3550624847412
+  ],
+  "loaded": true,
+  "materials": 13,
+  "meshes": 24
+ },
+ "town_dab980331189497": {
+  "aabb": [
+   24.7239933013916,
+   39.9911689758301,
+   22.508113861084
+  ],
+  "loaded": true,
+  "materials": 2,
+  "meshes": 7
+ },
+ "villa_1dff9af9099d4a": {
+  "aabb": [
+   33.2558250427246,
+   11.292140007019,
+   26.2206878662109
+  ],
+  "loaded": true,
+  "materials": 26,
+  "meshes": 294
+ }
+}
