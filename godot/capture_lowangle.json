@@ -1,28 +1,28 @@
 {
-  "area": "eye level 1.7 m on street S179, district 10 (farmland), looking east along the road",
+  "area": "eye level on the beach at the coast agent camera (-3432.90, 2.55, 1885.50), fov 60",
   "camera_looking_at": [
-    0.999059677124023,
-    -0.00184328330215067,
-    -0.0433173552155495
+    0.466283559799194,
+    0.023532385006547,
+    -0.884322285652161
   ],
   "camera_position": [
-    -3408.39990234375,
-    10.7224006652832,
-    -267.299987792969
+    -3432.89990234375,
+    2.54999995231628,
+    1885.5
   ],
   "camera_rotation_deg": [
-    -0.105612404644489,
-    -87.5173110961914,
-    0.0
+    1.34843075275421,
+    -27.8016891479492,
+    -0.710711061954498
   ],
-  "fov_deg": 70.0,
+  "fov_deg": 60.0,
   "resolution": [
-    960.0,
-    540.0
+    800.0,
+    450.0
   ],
   "shot": "res://capture_lowangle.png",
   "terrain_source": "data/dem/island_heightmap_16bit_carved.png (Copernicus GLO-30, carved) + land floor from the plan mask",
-  "time_utc": "2026-12-28T11:48:10",
+  "time_utc": "2026-12-28T11:55:19",
   "world": {
     "island_m": [
       9720.0,

@@ -40,15 +40,15 @@ func _ready() -> void:
 	print("REGIONS ", terrain.data.get_region_count(), " world=", world_w, "x", world_h)
 
 	# --- sea: real geometry clipped to the plan's sea mask (tools/build_sea.py) ---
-	var sea_scene: PackedScene = load("res://assets/water/sea_plane.glb")
-	if sea_scene:
-		var sea_inst: Node3D = sea_scene.instantiate()
+	var sea_mesh: Mesh = load("res://assets/water/sea_surface.obj")
+	if sea_mesh:
+		var sea_mi := MeshInstance3D.new()
+		sea_mi.name = "Sea"
+		sea_mi.mesh = sea_mesh
 		var wm := ShaderMaterial.new()
 		wm.shader = load("res://assets/water/sea.gdshader")
-		for c in sea_inst.get_children():
-			if c is MeshInstance3D:
-				(c as MeshInstance3D).material_override = wm
-		add_child(sea_inst)
+		sea_mi.material_override = wm
+		add_child(sea_mi)
 
 	var cam := Camera3D.new()
 	cam.far = 40000.0
@@ -92,13 +92,9 @@ func _ready() -> void:
 	# top-down shot skipped in this run: only the eye-level frame is being judged
 
 	# shot 2: low angle from the south-west, looking across the island
-	var road_a := Vector3(-3408.4, 0.0, -267.3)
-	var road_b := Vector3(-3300.0, 0.0, -272.0)
-	var gy: float = terrain.data.get_height(road_a)
-	cam.global_position = Vector3(road_a.x, gy + 1.7, road_a.z)
-	cam.fov = 70.0
-	cam.look_at(Vector3(road_b.x, gy + 1.5, road_b.z), Vector3.UP)
-	_write_capture_meta("res://capture_lowangle.png", "eye level 1.7 m on street S179, district 10 (farmland), looking east along the road", cam)
+	cam.global_transform = Transform3D(Basis(Vector3(0.8846, -0.0124, 0.4661), Vector3(0.0, 0.9996, 0.0266), Vector3(-0.4663, -0.0235, 0.8843)), Vector3(-3432.90, 2.55, 1885.50))
+	cam.fov = 60.0
+	_write_capture_meta("res://capture_lowangle.png", "eye level on the beach at the coast agent camera (-3432.90, 2.55, 1885.50), fov 60", cam)
 	await _shoot("res://capture_lowangle.png")
 
 	print("CAM_LOW ", cam.global_position)

@@ -8,14 +8,16 @@
   "max_m": 48.35,
   "land_min_m": 2.15,
   "land_max_m": 48.35,
-  "composition": "on land: max(carved DEM, land floor from data/terrain/island_floor_30m.raw); on sea: seabed ramp",
+  "composition_order": [
+    "1. raises only, with max(): land floor over the rivers agent's heightmap (which already carries coast raise, mountain skirt and the carved channels in the correct order)",
+    "2. seabed on sea cells from the plan mask"
+  ],
   "sources": {
-    "elevation": "data/dem/island_heightmap_16bit_carved.png (Copernicus GLO-30, carved)",
-    "land_floor": "data/terrain/island_floor_30m.raw (1.5 m coast -> 8 m inland)",
+    "base": "data/dem/island_heightmap_16bit_coast.png (rivers agent: raise then carve)",
+    "land_floor": "data/terrain/island_floor_30m.raw",
     "land_mask": "plan sheet sea colours, box-filtered to 324x351"
   },
-  "seabed": "-1.0 m at the shoreline to -12.0 m at 300 m offshore (generated from the plan mask, not a DEM value)",
   "verification": {
-    "floor_cells_at_or_above_0_5m_now_below_0_5m": 0
+    "cells_below_floor_file_ie_carves_preserved": 24677
   }
 }
