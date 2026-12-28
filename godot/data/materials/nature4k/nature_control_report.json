@@ -1,0 +1,13 @@
+{
+ "classes": {
+  "dry_sand": 0.014,
+  "wet_sand": 0.035,
+  "rock": 0.002,
+  "gravel": 0.022,
+  "dirt": 0.373,
+  "grass_dry": 0.553
+ },
+ "resolution": 2048,
+ "rule": "wet sand h<1.5 | dry sand h<4.5 | rock slope>=10 deg | gravel slope>=6 deg | dry grass h>8 m and slope<4.5 deg | dirt the rest (2-octave noise breaks the grass). Slope computed on the DEM native 30 m cells; class map upsampled to 2048 then a 3x3 majority filter. Water alpha 0 - the shader does not paint water, the sea mesh covers it.",
+ "source": "DEM 324x351 @30 m, max 48.35 m"
+}

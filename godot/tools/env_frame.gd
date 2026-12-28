@@ -17,6 +17,7 @@ func _ready() -> void:
 	var pitch := -3.0
 	var eye := 1.7
 	var fogmode := "game"
+	var sunside := "behind"
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--q="): q = a.substr(4)
 		elif a.begins_with("--shot="): shot = a.substr(7)
@@ -27,6 +28,7 @@ func _ready() -> void:
 		elif a.begins_with("--pitch="): pitch = float(a.substr(8))
 		elif a.begins_with("--eye="): eye = float(a.substr(6))
 		elif a.begins_with("--fog="): fogmode = a.substr(6)
+		elif a.begins_with("--sun="): sunside = a.substr(6)
 	print("ENV q=", q, " shot=", shot, " cam=", cam_xz, " yaw=", yaw, " pitch=", pitch)
 
 	_build_terrain()
@@ -46,7 +48,7 @@ func _ready() -> void:
 	print("CAM pos=", cam.global_position, " ground=", gy, " eye=", eye)
 
 	var light := DirectionalLight3D.new()
-	light.rotation_degrees = Vector3(-12.0, -95.0, 0.0)   # 12 deg above the horizon, in the west
+	light.rotation_degrees = Vector3(-30.0, 90.0, 0.0) if sunside == "behind" else Vector3(-12.0, -95.0, 0.0)
 	light.light_color = Color(1.0, 0.81, 0.37)
 	light.light_energy = 1.1
 	light.shadow_enabled = true
@@ -105,8 +107,8 @@ func _sand_assets() -> Terrain3DAssets:
 	t.normal_texture = ImageTexture.create_from_image(nor)
 	t.roughness = 0.88
 	t.albedo_color = Color(1.55, 1.75, 1.95)   # corrected from the measured frame mean #79513c against the Matruh reference #d1c8af
-	t.uv_scale = 0.35
-	t.normal_depth = 1.0
+	t.uv_scale = 1.1
+	t.normal_depth = 0.22
 	var arr: Array[Terrain3DTextureAsset] = []
 	arr.resize(32)
 	arr[0] = t
@@ -127,6 +129,14 @@ func _build_sea() -> void:
 	wm.shader = load("res://assets/water/sea_surface.gdshader")
 	wm.set_shader_parameter("normal_tex", load("res://assets/water/water_normal.png"))
 	mi.material_override = wm
+	var ring: Mesh = load("res://data/terrain/sea_ring_30km.obj")
+	if ring:
+		var rmi := MeshInstance3D.new()
+		rmi.name = "SeaRing"
+		rmi.mesh = ring
+		rmi.material_override = wm
+		rmi.position = Vector3(0.0, 0.0, 0.0)
+		add_child(rmi)
 	mi.position = Vector3(0.0, 0.0, 0.0)   # sea level 0: the mesh stops at the terrain 0 m contour
 	add_child(mi)
 	var aabb: AABB = mesh.get_aabb()

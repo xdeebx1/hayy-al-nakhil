@@ -1,0 +1,32 @@
+[
+ {
+  "index": 0,
+  "role": "dry_sand",
+  "asset": "sand_01"
+ },
+ {
+  "index": 1,
+  "role": "wet_sand",
+  "asset": "damp_beach_sand_02"
+ },
+ {
+  "index": 2,
+  "role": "rock",
+  "asset": "rock_face"
+ },
+ {
+  "index": 3,
+  "role": "gravel",
+  "asset": "sandy_gravel_02"
+ },
+ {
+  "index": 4,
+  "role": "dirt",
+  "asset": "dry_ground_01"
+ },
+ {
+  "index": 5,
+  "role": "grass_dry",
+  "asset": "withered_grass"
+ }
+]
