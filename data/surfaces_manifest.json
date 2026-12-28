@@ -1,0 +1,10 @@
+{
+  "_note": "Surface textures used by the Terrain3D build. The PNGs are NOT committed (89 MB); download them by Drive file ID into godot/assets/surfaces/ with the same filename.",
+  "source": "ambientCG 2K PBR sets, from the user's Drive folder الطرق (1fzlu8IgMMXi9BXd4ge7gJjPrEbjj4Iyk)",
+  "files": [
+    {"name": "sand_03_diff_2k.png", "drive_id": "1ryxcYyOu77mHvAZ31JoYIG0foIMZeMhy", "bytes": 22861671, "role": "desert sand, terrain texture slot 0"},
+    {"name": "damp_beach_sand_02_diff_2k.png", "drive_id": "1AyXpLTUpPUW8bI3MzdGZpRk519B6LCM0", "bytes": 22810955, "role": "beach sand, slot reserved"},
+    {"name": "dirt_aerial_02_diff_2k.png", "drive_id": "1ZxWOuRXfTwD03LwxQuE-e0WDWjpTs-5e", "bytes": 24485283, "role": "downtown ground, slot 1"},
+    {"name": "mud_cracked_dry_03_diff_2k.png", "drive_id": "1_V7UMKn6MSoeNYPRmgrx-y6AR-o9-ZJ8", "bytes": 23096839, "role": "corniche, slot 2"}
+  ]
+}

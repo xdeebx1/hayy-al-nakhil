@@ -81,8 +81,8 @@ func _ready() -> void:
 	await _shoot("res://capture_topdown.png")
 
 	# shot 2: low angle from the south-west, looking across the island
-	cam.global_position = Vector3(-1200, 420, -2200)
-	cam.look_at(Vector3(-200, 20, -900), Vector3.UP)
+	cam.global_position = Vector3(-1200, 90, -2200)
+	cam.look_at(Vector3(-500, 30, -1200), Vector3.UP)
 	await _shoot("res://capture_lowangle.png")
 
 	print("CAM_LOW ", cam.global_position)
