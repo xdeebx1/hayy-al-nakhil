@@ -1,0 +1,39 @@
+{
+  "source": {
+    "product": "Copernicus DEM GLO-30 (COP30), COG",
+    "tile": "Copernicus_DSM_COG_10_N31_00_E027_00_DEM.tif",
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E027_00_DEM/Copernicus_DSM_COG_10_N31_00_E027_00_DEM.tif",
+    "crs": "EPSG:4326",
+    "native_res_m_approx": 30,
+    "tile_bytes": 11170132
+  },
+  "anchor": {
+    "decision": "island footprint centred on the Marsa Matruh coast (the user's own region); the plan sheet carries no coordinates, so this is an explicit choice, not a reading of the plan",
+    "centre_lat": 31.3543,
+    "centre_lon": 27.2373
+  },
+  "grid": {
+    "width_px": 971,
+    "height_px": 1051,
+    "metres_per_px": 10.0,
+    "footprint_m": [
+      9700.0,
+      10500.0
+    ],
+    "bounds_latlon": {
+      "west": 27.186281,
+      "south": 31.307139,
+      "east": 27.288319,
+      "north": 31.401461
+    },
+    "resampling": "bilinear from the 30 m source"
+  },
+  "elevation_m": {
+    "min_land": 0.0,
+    "max": 49.0,
+    "mean_land": 23.39,
+    "sea_cells_pct": 40.2,
+    "sea_handling": "source cells <= 0 m are written as 0 m; the island's land/sea outline comes from the plan, not from the DEM"
+  },
+  "encoding": "16-bit grayscale PNG, 0 = 0 m, 65535 = 49.0 m"
+}
