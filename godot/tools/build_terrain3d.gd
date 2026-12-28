@@ -36,9 +36,9 @@ func _ready() -> void:
 	earth.albedo_texture = ImageTexture.create_from_image(flat)
 	earth.uv_scale = 0.05
 	print("T1 ", Time.get_ticks_msec())
-	terrain.assets.set_texture_asset(0, _tex("sand_03_diff_2k.png", 0.08))
-	terrain.assets.set_texture_asset(1, _tex("dirt_aerial_02_diff_2k.png", 0.06))
-	terrain.assets.set_texture_asset(2, _tex("mud_cracked_dry_03_diff_2k.png", 0.07))
+	terrain.assets.set_texture_asset(0, _tex("sand_03_diff_2k.png", 0.02, "sand_03_nor_gl_2k.png"))
+	terrain.assets.set_texture_asset(1, _tex("dirt_aerial_02_diff_2k.png", 0.02))
+	terrain.assets.set_texture_asset(2, _tex("mud_cracked_dry_03_diff_2k.png", 0.02))
 	print("T2 ", Time.get_ticks_msec())
 	terrain.material.world_background = Terrain3DMaterial.NONE
 	terrain.material.auto_shader_enabled = true
@@ -88,13 +88,18 @@ func _ready() -> void:
 	print("CAM_LOW ", cam.global_position)
 	get_tree().quit()
 
-func _tex(fname: String, uv: float) -> Terrain3DTextureAsset:
+func _tex(fname: String, uv: float, nor: String = "", rough: String = "") -> Terrain3DTextureAsset:
 	var t: Terrain3DTextureAsset = Terrain3DTextureAsset.new()
 	t.name = fname.get_basename()
 	var img: Image = Image.load_from_file("res://assets/surfaces/" + fname)
 	img.convert(Image.FORMAT_RGBA8)
 	img.generate_mipmaps()
 	t.albedo_texture = ImageTexture.create_from_image(img)
+	if nor != "":
+		var n: Image = Image.load_from_file("res://assets/surfaces/" + nor)
+		n.convert(Image.FORMAT_RGBA8)
+		n.generate_mipmaps()
+		t.normal_texture = ImageTexture.create_from_image(n)
 	t.uv_scale = uv
 	return t
 
