@@ -1,0 +1,58 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Material" path="res://assets/materials/zones/materials/beach_strip_dry_sand.tres" id="1_m"]
+[ext_resource type="Material" path="res://assets/materials/zones/materials/city_hills_rock.tres" id="2_m"]
+[ext_resource type="Material" path="res://assets/materials/zones/materials/downtown_paving.tres" id="3_m"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_strip"]
+size = Vector2(12, 12)
+subdivide_width = 8
+subdivide_depth = 8
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 1
+background_color = Color(0.56, 0.65, 0.76, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.62, 0.74, 1)
+ambient_light_energy = 0.55
+fog_enabled = true
+fog_light_color = Color(0.66, 0.70, 0.76, 1)
+fog_density = 0.0018
+
+[sub_resource type="CameraAttributesPractical" id="CamAttr_1"]
+dof_blur_far_enabled = false
+
+[node name="ZonesDemo" type="Node3D"]
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.2076, 0.0000, 0.9782, 0.1526, 0.9878, 0.0324, -0.9662, 0.1560, -0.2050, 0, 6, 0)
+light_color = Color(1, 0.87, 0.72, 1)
+light_energy = 1.7
+light_angular_distance = 0.5
+shadow_enabled = true
+directional_shadow_max_distance = 120.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_1")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.7, 14)
+fov = 62.0
+near = 0.05
+far = 400.0
+attributes = SubResource("CamAttr_1")
+
+[node name="BeachStrip" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.0, 0, 0)
+mesh = SubResource("PlaneMesh_strip")
+surface_material_override/0 = ExtResource("1_m")
+
+[node name="CityHills" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0, 0, 0)
+mesh = SubResource("PlaneMesh_strip")
+surface_material_override/0 = ExtResource("2_m")
+
+[node name="Downtown" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.0, 0, 0)
+mesh = SubResource("PlaneMesh_strip")
+surface_material_override/0 = ExtResource("3_m")

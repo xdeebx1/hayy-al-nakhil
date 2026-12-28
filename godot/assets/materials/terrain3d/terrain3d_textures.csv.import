@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://crlcup3raav1j"
+
+[deps]
+
+files=["res://assets/materials/terrain3d/terrain3d_textures.slot.translation", "res://assets/materials/terrain3d/terrain3d_textures.role.translation", "res://assets/materials/terrain3d/terrain3d_textures.texture.translation", "res://assets/materials/terrain3d/terrain3d_textures.albedo.translation", "res://assets/materials/terrain3d/terrain3d_textures.normal.translation", "res://assets/materials/terrain3d/terrain3d_textures.uv.translation", "res://assets/materials/terrain3d/terrain3d_textures.tile.translation"]
+
+source_file="res://assets/materials/terrain3d/terrain3d_textures.csv"
+dest_files=["res://assets/materials/terrain3d/terrain3d_textures.slot.translation", "res://assets/materials/terrain3d/terrain3d_textures.role.translation", "res://assets/materials/terrain3d/terrain3d_textures.texture.translation", "res://assets/materials/terrain3d/terrain3d_textures.albedo.translation", "res://assets/materials/terrain3d/terrain3d_textures.normal.translation", "res://assets/materials/terrain3d/terrain3d_textures.uv.translation", "res://assets/materials/terrain3d/terrain3d_textures.tile.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

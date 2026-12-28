@@ -1,0 +1,444 @@
+{
+ "zones": {
+  "downtown": {
+   "sand": "park_sand",
+   "stone": "Ground092A",
+   "paving": "Road007"
+  },
+  "midtown": {
+   "stone": "Ground093C",
+   "paving": "Ground061",
+   "sand": "park_sand"
+  },
+  "central_res": {
+   "paving": "Road009C",
+   "sand": "park_sand"
+  },
+  "west_res": {
+   "paving": "Road007",
+   "sand": "park_sand"
+  },
+  "beach_strip": {
+   "dry_sand": "sand_01",
+   "wet_sand": "damp_beach_sand_02",
+   "backshore": "sand_03",
+   "dune": "sand_02"
+  },
+  "city_hills": {
+   "rock": "Rock051",
+   "scree": "Ground031",
+   "soil": "Rock029",
+   "scrub": "Rock063"
+  },
+  "suburbs": {
+   "soil": "Ground068",
+   "paving": "Road009C",
+   "sand": "park_sand"
+  },
+  "farmland": {
+   "soil": "Ground104",
+   "soil_dark": "Ground068",
+   "paving": "Road013A",
+   "ridge": "Rock063"
+  },
+  "port": {
+   "apron": "Ground092A",
+   "paving": "Ground061"
+  },
+  "industrial": {
+   "hardstanding": "Ground048",
+   "gravel": "Ground031",
+   "paving": "Ground093C"
+  },
+  "desert_village": {
+   "sand": "Ground057",
+   "rock": "Rock029",
+   "soil": "Ground109",
+   "road": "Road013A"
+  },
+  "nw_coastal_town": {
+   "sand": "Ground057",
+   "paving": "Road013A"
+  },
+  "coastal_hwy": {
+   "gravel": "Ground061",
+   "soil": "Ground111",
+   "asphalt": "Asphalt025C"
+  },
+  "dirt_airstrip": {
+   "hardstanding": "Ground048",
+   "gravel": "Ground031"
+  }
+ },
+ "materials": [
+  {
+   "zone": "downtown",
+   "material": "sand",
+   "file": "materials/downtown_sand.tres",
+   "texture_set": "park_sand",
+   "source": "Poly Haven 1k",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "downtown",
+   "material": "stone",
+   "file": "materials/downtown_stone.tres",
+   "texture_set": "Ground092A",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "downtown",
+   "material": "paving",
+   "file": "materials/downtown_paving.tres",
+   "texture_set": "Road007",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "midtown",
+   "material": "stone",
+   "file": "materials/midtown_stone.tres",
+   "texture_set": "Ground093C",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "midtown",
+   "material": "paving",
+   "file": "materials/midtown_paving.tres",
+   "texture_set": "Ground061",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "midtown",
+   "material": "sand",
+   "file": "materials/midtown_sand.tres",
+   "texture_set": "park_sand",
+   "source": "Poly Haven 1k",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "central_res",
+   "material": "paving",
+   "file": "materials/central_res_paving.tres",
+   "texture_set": "Road009C",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "central_res",
+   "material": "sand",
+   "file": "materials/central_res_sand.tres",
+   "texture_set": "park_sand",
+   "source": "Poly Haven 1k",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "west_res",
+   "material": "paving",
+   "file": "materials/west_res_paving.tres",
+   "texture_set": "Road007",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "west_res",
+   "material": "sand",
+   "file": "materials/west_res_sand.tres",
+   "texture_set": "park_sand",
+   "source": "Poly Haven 1k",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "beach_strip",
+   "material": "dry_sand",
+   "file": "materials/beach_strip_dry_sand.tres",
+   "texture_set": "sand_01",
+   "source": "Poly Haven 1k",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "beach_strip",
+   "material": "wet_sand",
+   "file": "materials/beach_strip_wet_sand.tres",
+   "texture_set": "damp_beach_sand_02",
+   "source": "Poly Haven 1k",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "beach_strip",
+   "material": "backshore",
+   "file": "materials/beach_strip_backshore.tres",
+   "texture_set": "sand_03",
+   "source": "Poly Haven 1k",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "beach_strip",
+   "material": "dune",
+   "file": "materials/beach_strip_dune.tres",
+   "texture_set": "sand_02",
+   "source": "Poly Haven 1k",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "city_hills",
+   "material": "rock",
+   "file": "materials/city_hills_rock.tres",
+   "texture_set": "Rock051",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 7,
+   "maps": 3
+  },
+  {
+   "zone": "city_hills",
+   "material": "scree",
+   "file": "materials/city_hills_scree.tres",
+   "texture_set": "Ground031",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 5,
+   "maps": 3
+  },
+  {
+   "zone": "city_hills",
+   "material": "soil",
+   "file": "materials/city_hills_soil.tres",
+   "texture_set": "Rock029",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "city_hills",
+   "material": "scrub",
+   "file": "materials/city_hills_scrub.tres",
+   "texture_set": "Rock063",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 5,
+   "maps": 3
+  },
+  {
+   "zone": "suburbs",
+   "material": "soil",
+   "file": "materials/suburbs_soil.tres",
+   "texture_set": "Ground068",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "suburbs",
+   "material": "paving",
+   "file": "materials/suburbs_paving.tres",
+   "texture_set": "Road009C",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "suburbs",
+   "material": "sand",
+   "file": "materials/suburbs_sand.tres",
+   "texture_set": "park_sand",
+   "source": "Poly Haven 1k",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "farmland",
+   "material": "soil",
+   "file": "materials/farmland_soil.tres",
+   "texture_set": "Ground104",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  },
+  {
+   "zone": "farmland",
+   "material": "soil_dark",
+   "file": "materials/farmland_soil_dark.tres",
+   "texture_set": "Ground068",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  },
+  {
+   "zone": "farmland",
+   "material": "paving",
+   "file": "materials/farmland_paving.tres",
+   "texture_set": "Road013A",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  },
+  {
+   "zone": "farmland",
+   "material": "ridge",
+   "file": "materials/farmland_ridge.tres",
+   "texture_set": "Rock063",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "port",
+   "material": "apron",
+   "file": "materials/port_apron.tres",
+   "texture_set": "Ground092A",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "port",
+   "material": "paving",
+   "file": "materials/port_paving.tres",
+   "texture_set": "Ground061",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "industrial",
+   "material": "hardstanding",
+   "file": "materials/industrial_hardstanding.tres",
+   "texture_set": "Ground048",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  },
+  {
+   "zone": "industrial",
+   "material": "gravel",
+   "file": "materials/industrial_gravel.tres",
+   "texture_set": "Ground031",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "industrial",
+   "material": "paving",
+   "file": "materials/industrial_paving.tres",
+   "texture_set": "Ground093C",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "desert_village",
+   "material": "sand",
+   "file": "materials/desert_village_sand.tres",
+   "texture_set": "Ground057",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "desert_village",
+   "material": "rock",
+   "file": "materials/desert_village_rock.tres",
+   "texture_set": "Rock029",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 6,
+   "maps": 3
+  },
+  {
+   "zone": "desert_village",
+   "material": "soil",
+   "file": "materials/desert_village_soil.tres",
+   "texture_set": "Ground109",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "desert_village",
+   "material": "road",
+   "file": "materials/desert_village_road.tres",
+   "texture_set": "Road013A",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "nw_coastal_town",
+   "material": "sand",
+   "file": "materials/nw_coastal_town_sand.tres",
+   "texture_set": "Ground057",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "nw_coastal_town",
+   "material": "paving",
+   "file": "materials/nw_coastal_town_paving.tres",
+   "texture_set": "Road013A",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 8,
+   "maps": 3
+  },
+  {
+   "zone": "coastal_hwy",
+   "material": "gravel",
+   "file": "materials/coastal_hwy_gravel.tres",
+   "texture_set": "Ground061",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  },
+  {
+   "zone": "coastal_hwy",
+   "material": "soil",
+   "file": "materials/coastal_hwy_soil.tres",
+   "texture_set": "Ground111",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  },
+  {
+   "zone": "coastal_hwy",
+   "material": "asphalt",
+   "file": "materials/coastal_hwy_asphalt.tres",
+   "texture_set": "Asphalt025C",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  },
+  {
+   "zone": "dirt_airstrip",
+   "material": "hardstanding",
+   "file": "materials/dirt_airstrip_hardstanding.tres",
+   "texture_set": "Ground048",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 12,
+   "maps": 3
+  },
+  {
+   "zone": "dirt_airstrip",
+   "material": "gravel",
+   "file": "materials/dirt_airstrip_gravel.tres",
+   "texture_set": "Ground031",
+   "source": "ambientCG 1K-JPG",
+   "tile_m": 10,
+   "maps": 3
+  }
+ ]
+}

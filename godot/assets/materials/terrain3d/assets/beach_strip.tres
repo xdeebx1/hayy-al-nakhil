@@ -1,0 +1,62 @@
+[gd_resource type="Terrain3DAssets" load_steps=13 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_01_albedo_height.dds" id="0a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_01_normal_rough.dds" id="0n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/damp_beach_sand_02_albedo_height.dds" id="1a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/damp_beach_sand_02_normal_rough.dds" id="1n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_03_albedo_height.dds" id="2a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_03_normal_rough.dds" id="2n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_02_albedo_height.dds" id="3a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_02_normal_rough.dds" id="3n"]
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_0"]
+name = "dry_sand_sand_01"
+id = 0
+albedo_texture = ExtResource("0a")
+normal_texture = ExtResource("0n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_1"]
+name = "wet_sand_damp_beach_sand_02"
+id = 1
+albedo_texture = ExtResource("1a")
+normal_texture = ExtResource("1n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_2"]
+name = "backshore_sand_03"
+id = 2
+albedo_texture = ExtResource("2a")
+normal_texture = ExtResource("2n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_3"]
+name = "dune_sand_02"
+id = 3
+albedo_texture = ExtResource("3a")
+normal_texture = ExtResource("3n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[resource]
+resource_name = "beach_strip_terrain3d"
+texture_list = [SubResource("tex_0"), SubResource("tex_1"), SubResource("tex_2"), SubResource("tex_3")]

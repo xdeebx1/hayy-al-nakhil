@@ -1,0 +1,62 @@
+[gd_resource type="Terrain3DAssets" load_steps=13 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground048_albedo_height.dds" id="0a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground048_normal_rough.dds" id="0n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground031_albedo_height.dds" id="1a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground031_normal_rough.dds" id="1n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground093C_albedo_height.dds" id="2a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground093C_normal_rough.dds" id="2n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road009C_albedo_height.dds" id="3a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road009C_normal_rough.dds" id="3n"]
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_0"]
+name = "hardstanding_Ground048"
+id = 0
+albedo_texture = ExtResource("0a")
+normal_texture = ExtResource("0n")
+uv_scale = 0.1000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_1"]
+name = "gravel_Ground031"
+id = 1
+albedo_texture = ExtResource("1a")
+normal_texture = ExtResource("1n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_2"]
+name = "paving_Ground093C"
+id = 2
+albedo_texture = ExtResource("2a")
+normal_texture = ExtResource("2n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_3"]
+name = "lane_Road009C"
+id = 3
+albedo_texture = ExtResource("3a")
+normal_texture = ExtResource("3n")
+uv_scale = 0.1250
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[resource]
+resource_name = "industrial_terrain3d"
+texture_list = [SubResource("tex_0"), SubResource("tex_1"), SubResource("tex_2"), SubResource("tex_3")]

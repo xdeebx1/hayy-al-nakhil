@@ -1,0 +1,312 @@
+{
+ "zones": {
+  "downtown": [
+   {
+    "role": "paving",
+    "set": "Road007",
+    "tile_m": 8
+   },
+   {
+    "role": "stone",
+    "set": "Ground092A",
+    "tile_m": 6
+   },
+   {
+    "role": "kerb",
+    "set": "Ground093C",
+    "tile_m": 6
+   },
+   {
+    "role": "park",
+    "set": "park_sand",
+    "tile_m": 6
+   }
+  ],
+  "midtown": [
+   {
+    "role": "stone",
+    "set": "Ground093C",
+    "tile_m": 6
+   },
+   {
+    "role": "paving",
+    "set": "Ground061",
+    "tile_m": 6
+   },
+   {
+    "role": "street",
+    "set": "Road007",
+    "tile_m": 8
+   },
+   {
+    "role": "park",
+    "set": "park_sand",
+    "tile_m": 6
+   }
+  ],
+  "central_res": [
+   {
+    "role": "street",
+    "set": "Road009C",
+    "tile_m": 8
+   },
+   {
+    "role": "park",
+    "set": "park_sand",
+    "tile_m": 6
+   },
+   {
+    "role": "verge",
+    "set": "Ground068",
+    "tile_m": 6
+   },
+   {
+    "role": "walk",
+    "set": "Ground092A",
+    "tile_m": 6
+   }
+  ],
+  "west_res": [
+   {
+    "role": "street",
+    "set": "Road007",
+    "tile_m": 8
+   },
+   {
+    "role": "park",
+    "set": "park_sand",
+    "tile_m": 6
+   },
+   {
+    "role": "lane",
+    "set": "Road009C",
+    "tile_m": 8
+   },
+   {
+    "role": "verge",
+    "set": "Ground068",
+    "tile_m": 6
+   }
+  ],
+  "beach_strip": [
+   {
+    "role": "dry_sand",
+    "set": "sand_01",
+    "tile_m": 6
+   },
+   {
+    "role": "wet_sand",
+    "set": "damp_beach_sand_02",
+    "tile_m": 6
+   },
+   {
+    "role": "backshore",
+    "set": "sand_03",
+    "tile_m": 6
+   },
+   {
+    "role": "dune",
+    "set": "sand_02",
+    "tile_m": 6
+   }
+  ],
+  "city_hills": [
+   {
+    "role": "rock",
+    "set": "Rock051",
+    "tile_m": 5
+   },
+   {
+    "role": "scree",
+    "set": "Ground031",
+    "tile_m": 5
+   },
+   {
+    "role": "soil",
+    "set": "Rock029",
+    "tile_m": 6
+   },
+   {
+    "role": "scrub",
+    "set": "Rock063",
+    "tile_m": 5
+   }
+  ],
+  "suburbs": [
+   {
+    "role": "soil",
+    "set": "Ground068",
+    "tile_m": 6
+   },
+   {
+    "role": "street",
+    "set": "Road009C",
+    "tile_m": 8
+   },
+   {
+    "role": "park",
+    "set": "park_sand",
+    "tile_m": 6
+   },
+   {
+    "role": "lane",
+    "set": "Road013A",
+    "tile_m": 8
+   }
+  ],
+  "farmland": [
+   {
+    "role": "soil",
+    "set": "Ground104",
+    "tile_m": 10
+   },
+   {
+    "role": "soil_dark",
+    "set": "Ground068",
+    "tile_m": 10
+   },
+   {
+    "role": "track",
+    "set": "Road013A",
+    "tile_m": 10
+   },
+   {
+    "role": "ridge",
+    "set": "Rock063",
+    "tile_m": 8
+   }
+  ],
+  "port": [
+   {
+    "role": "apron",
+    "set": "Ground092A",
+    "tile_m": 8
+   },
+   {
+    "role": "yard",
+    "set": "Ground061",
+    "tile_m": 6
+   },
+   {
+    "role": "hardstanding",
+    "set": "Ground048",
+    "tile_m": 10
+   },
+   {
+    "role": "lane",
+    "set": "Road009C",
+    "tile_m": 8
+   }
+  ],
+  "industrial": [
+   {
+    "role": "hardstanding",
+    "set": "Ground048",
+    "tile_m": 10
+   },
+   {
+    "role": "gravel",
+    "set": "Ground031",
+    "tile_m": 6
+   },
+   {
+    "role": "paving",
+    "set": "Ground093C",
+    "tile_m": 6
+   },
+   {
+    "role": "lane",
+    "set": "Road009C",
+    "tile_m": 8
+   }
+  ],
+  "desert_village": [
+   {
+    "role": "sand",
+    "set": "Ground057",
+    "tile_m": 8
+   },
+   {
+    "role": "rock",
+    "set": "Rock029",
+    "tile_m": 6
+   },
+   {
+    "role": "soil",
+    "set": "Ground109",
+    "tile_m": 8
+   },
+   {
+    "role": "road",
+    "set": "Road013A",
+    "tile_m": 8
+   }
+  ],
+  "nw_coastal_town": [
+   {
+    "role": "sand",
+    "set": "Ground057",
+    "tile_m": 8
+   },
+   {
+    "role": "road",
+    "set": "Road013A",
+    "tile_m": 8
+   },
+   {
+    "role": "gravel",
+    "set": "Ground061",
+    "tile_m": 6
+   },
+   {
+    "role": "beach",
+    "set": "sand_02",
+    "tile_m": 8
+   }
+  ],
+  "coastal_hwy": [
+   {
+    "role": "gravel",
+    "set": "Ground061",
+    "tile_m": 10
+   },
+   {
+    "role": "soil",
+    "set": "Ground111",
+    "tile_m": 10
+   },
+   {
+    "role": "asphalt",
+    "set": "Asphalt025C",
+    "tile_m": 10
+   },
+   {
+    "role": "ridge",
+    "set": "Rock063",
+    "tile_m": 8
+   }
+  ],
+  "dirt_airstrip": [
+   {
+    "role": "hardstanding",
+    "set": "Ground048",
+    "tile_m": 12
+   },
+   {
+    "role": "gravel",
+    "set": "Ground031",
+    "tile_m": 10
+   },
+   {
+    "role": "verge",
+    "set": "Ground061",
+    "tile_m": 10
+   },
+   {
+    "role": "soil",
+    "set": "Ground111",
+    "tile_m": 10
+   }
+  ]
+ }
+}

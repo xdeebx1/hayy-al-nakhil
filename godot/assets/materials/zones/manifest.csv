@@ -1,0 +1,42 @@
+zone,material,file,texture_set,source,tile_m,maps
+downtown,sand,materials/downtown_sand.tres,park_sand,Poly Haven 1k,6,3
+downtown,stone,materials/downtown_stone.tres,Ground092A,ambientCG 1K-JPG,6,3
+downtown,paving,materials/downtown_paving.tres,Road007,ambientCG 1K-JPG,8,3
+midtown,stone,materials/midtown_stone.tres,Ground093C,ambientCG 1K-JPG,6,3
+midtown,paving,materials/midtown_paving.tres,Ground061,ambientCG 1K-JPG,6,3
+midtown,sand,materials/midtown_sand.tres,park_sand,Poly Haven 1k,6,3
+central_res,paving,materials/central_res_paving.tres,Road009C,ambientCG 1K-JPG,8,3
+central_res,sand,materials/central_res_sand.tres,park_sand,Poly Haven 1k,6,3
+west_res,paving,materials/west_res_paving.tres,Road007,ambientCG 1K-JPG,8,3
+west_res,sand,materials/west_res_sand.tres,park_sand,Poly Haven 1k,6,3
+beach_strip,dry_sand,materials/beach_strip_dry_sand.tres,sand_01,Poly Haven 1k,8,3
+beach_strip,wet_sand,materials/beach_strip_wet_sand.tres,damp_beach_sand_02,Poly Haven 1k,8,3
+beach_strip,backshore,materials/beach_strip_backshore.tres,sand_03,Poly Haven 1k,8,3
+beach_strip,dune,materials/beach_strip_dune.tres,sand_02,Poly Haven 1k,8,3
+city_hills,rock,materials/city_hills_rock.tres,Rock051,ambientCG 1K-JPG,7,3
+city_hills,scree,materials/city_hills_scree.tres,Ground031,ambientCG 1K-JPG,5,3
+city_hills,soil,materials/city_hills_soil.tres,Rock029,ambientCG 1K-JPG,6,3
+city_hills,scrub,materials/city_hills_scrub.tres,Rock063,ambientCG 1K-JPG,5,3
+suburbs,soil,materials/suburbs_soil.tres,Ground068,ambientCG 1K-JPG,6,3
+suburbs,paving,materials/suburbs_paving.tres,Road009C,ambientCG 1K-JPG,8,3
+suburbs,sand,materials/suburbs_sand.tres,park_sand,Poly Haven 1k,6,3
+farmland,soil,materials/farmland_soil.tres,Ground104,ambientCG 1K-JPG,10,3
+farmland,soil_dark,materials/farmland_soil_dark.tres,Ground068,ambientCG 1K-JPG,10,3
+farmland,paving,materials/farmland_paving.tres,Road013A,ambientCG 1K-JPG,10,3
+farmland,ridge,materials/farmland_ridge.tres,Rock063,ambientCG 1K-JPG,8,3
+port,apron,materials/port_apron.tres,Ground092A,ambientCG 1K-JPG,8,3
+port,paving,materials/port_paving.tres,Ground061,ambientCG 1K-JPG,6,3
+industrial,hardstanding,materials/industrial_hardstanding.tres,Ground048,ambientCG 1K-JPG,10,3
+industrial,gravel,materials/industrial_gravel.tres,Ground031,ambientCG 1K-JPG,6,3
+industrial,paving,materials/industrial_paving.tres,Ground093C,ambientCG 1K-JPG,6,3
+desert_village,sand,materials/desert_village_sand.tres,Ground057,ambientCG 1K-JPG,8,3
+desert_village,rock,materials/desert_village_rock.tres,Rock029,ambientCG 1K-JPG,6,3
+desert_village,soil,materials/desert_village_soil.tres,Ground109,ambientCG 1K-JPG,8,3
+desert_village,road,materials/desert_village_road.tres,Road013A,ambientCG 1K-JPG,8,3
+nw_coastal_town,sand,materials/nw_coastal_town_sand.tres,Ground057,ambientCG 1K-JPG,8,3
+nw_coastal_town,paving,materials/nw_coastal_town_paving.tres,Road013A,ambientCG 1K-JPG,8,3
+coastal_hwy,gravel,materials/coastal_hwy_gravel.tres,Ground061,ambientCG 1K-JPG,10,3
+coastal_hwy,soil,materials/coastal_hwy_soil.tres,Ground111,ambientCG 1K-JPG,10,3
+coastal_hwy,asphalt,materials/coastal_hwy_asphalt.tres,Asphalt025C,ambientCG 1K-JPG,10,3
+dirt_airstrip,hardstanding,materials/dirt_airstrip_hardstanding.tres,Ground048,ambientCG 1K-JPG,12,3
+dirt_airstrip,gravel,materials/dirt_airstrip_gravel.tres,Ground031,ambientCG 1K-JPG,10,3

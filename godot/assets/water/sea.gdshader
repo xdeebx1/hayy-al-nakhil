@@ -9,11 +9,11 @@ render_mode blend_mix, depth_draw_never, cull_back, diffuse_burley, specular_sch
 uniform vec3 shallow_color : source_color = vec3(0.16, 0.58, 0.60);
 uniform vec3 mid_color : source_color = vec3(0.06, 0.30, 0.42);
 uniform vec3 deep_color : source_color = vec3(0.015, 0.075, 0.16);
-uniform float depth_shallow : hint_range(0.0, 20.0) = 2.0;
-uniform float depth_deep : hint_range(0.0, 60.0) = 18.0;
+uniform float depth_shallow : hint_range(0.0, 20.0) = 3.0;
+uniform float depth_deep : hint_range(0.0, 60.0) = 22.0;
 uniform vec3 foam_color : source_color = vec3(0.92, 0.95, 0.96);
-uniform float foam_width : hint_range(0.0, 8.0) = 1.6;
-uniform float foam_softness : hint_range(0.0, 4.0) = 1.0;
+uniform float foam_shore_m : hint_range(0.0, 40.0) = 6.0;   // band width from the shoreline, metres
+uniform float foam_softness_m : hint_range(0.0, 40.0) = 4.0;
 uniform float surface_ripple : hint_range(0.0, 1.0) = 0.015;
 
 uniform sampler2D depth_tex : hint_depth_texture;
@@ -36,11 +36,21 @@ void fragment() {
 	col = mix(col, deep_color, t_deep);
 
 	// gentle ripple on the surface normal so the sun catches it
-	float ripple = sin(VERTEX.x * 0.35 + TIME * 0.7) * cos(VERTEX.z * 0.31 - TIME * 0.5);
-	vec3 n = normalize(NORMAL + vec3(ripple, 0.0, ripple) * surface_ripple);
+	// two crossing wave trains at different scales; no single low-frequency term,
+	// so the surface never reads as concentric rings
+	float r1 = sin(VERTEX.x * 0.055 + TIME * 0.55) * sin(VERTEX.z * 0.061 - TIME * 0.42);
+	float r2 = sin((VERTEX.x + VERTEX.z) * 0.021 - TIME * 0.27);
+	float r3 = sin((VERTEX.x - VERTEX.z * 0.7) * 0.14 + TIME * 0.9);
+	float ripple = (r1 * 0.5 + r2 * 0.35 + r3 * 0.15);
+	// fade the ripple out with distance from the camera, or it aliases into stripes
+	float cam_dist = length(VERTEX - CAMERA_POSITION_WORLD);
+	float ripple_fade = 1.0 - smoothstep(120.0, 400.0, cam_dist);
+	vec3 n = normalize(NORMAL + vec3(ripple, 0.0, ripple * 0.7) * surface_ripple * ripple_fade);
 
-	// foam: a band where the water is very shallow, i.e. against the shore
-	float foam = 1.0 - smoothstep(foam_width, foam_width + foam_softness, water_depth);
+	// foam: a band measured from the shoreline itself. UV.x carries the distance
+	// to the nearest land cell, normalised to 200 m, baked by tools/build_sea.py.
+	float shore_m = UV.x * 200.0;
+	float foam = 1.0 - smoothstep(foam_shore_m, foam_shore_m + foam_softness_m, shore_m);
 	foam *= 0.75 + 0.25 * sin(TIME * 1.4 + VERTEX.x * 0.2 + VERTEX.z * 0.2);
 	col = mix(col, foam_color, clamp(foam, 0.0, 1.0));
 

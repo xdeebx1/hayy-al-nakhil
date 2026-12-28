@@ -1,28 +1,28 @@
 {
-  "area": "downtown/corniche low angle",
+  "area": "eye level 1.7 m on street S179, district 10 (farmland), looking east along the road",
   "camera_looking_at": [
-    0.572770893573761,
-    -0.0490946397185326,
-    0.818243980407715
+    0.999059677124023,
+    -0.00184328330215067,
+    -0.0433173552155495
   ],
   "camera_position": [
-    -1200.0,
-    90.0,
-    -2200.0
+    -3408.39990234375,
+    10.7224006652832,
+    -267.299987792969
   ],
   "camera_rotation_deg": [
-    -2.81404685974121,
-    -145.007965087891,
+    -0.105612404644489,
+    -87.5173110961914,
     0.0
   ],
-  "fov_deg": 60.0,
+  "fov_deg": 70.0,
   "resolution": [
-    1280.0,
-    720.0
+    960.0,
+    540.0
   ],
   "shot": "res://capture_lowangle.png",
   "terrain_source": "data/dem/island_heightmap_16bit_carved.png (Copernicus GLO-30, carved) + land floor from the plan mask",
-  "time_utc": "2026-12-28T11:26:54",
+  "time_utc": "2026-12-28T11:48:10",
   "world": {
     "island_m": [
       9720.0,

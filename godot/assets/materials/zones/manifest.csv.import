@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b47btwseuc2s4"
+
+[deps]
+
+files=["res://assets/materials/zones/manifest.material.translation", "res://assets/materials/zones/manifest.file.translation", "res://assets/materials/zones/manifest.texture.translation", "res://assets/materials/zones/manifest.source.translation", "res://assets/materials/zones/manifest.tile.translation", "res://assets/materials/zones/manifest.maps.translation"]
+
+source_file="res://assets/materials/zones/manifest.csv"
+dest_files=["res://assets/materials/zones/manifest.material.translation", "res://assets/materials/zones/manifest.file.translation", "res://assets/materials/zones/manifest.texture.translation", "res://assets/materials/zones/manifest.source.translation", "res://assets/materials/zones/manifest.tile.translation", "res://assets/materials/zones/manifest.maps.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

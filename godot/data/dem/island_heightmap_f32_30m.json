@@ -6,7 +6,16 @@
   "metres_per_px": 30.0,
   "min_m": -12.0,
   "max_m": 48.35,
-  "source": "data/dem/island_heightmap_16bit_carved.png for land; seabed generated from the plan mask distance (NOT a DEM value)",
-  "seabed": "-1.0 m at the shoreline falling to -12.0 m at 300 m offshore",
-  "carve": "3891 cells changed vs the uncarved DEM, all lowered, deepest cut 5.77 m"
+  "land_min_m": 2.15,
+  "land_max_m": 48.35,
+  "composition": "on land: max(carved DEM, land floor from data/terrain/island_floor_30m.raw); on sea: seabed ramp",
+  "sources": {
+    "elevation": "data/dem/island_heightmap_16bit_carved.png (Copernicus GLO-30, carved)",
+    "land_floor": "data/terrain/island_floor_30m.raw (1.5 m coast -> 8 m inland)",
+    "land_mask": "plan sheet sea colours, box-filtered to 324x351"
+  },
+  "seabed": "-1.0 m at the shoreline to -12.0 m at 300 m offshore (generated from the plan mask, not a DEM value)",
+  "verification": {
+    "floor_cells_at_or_above_0_5m_now_below_0_5m": 0
+  }
 }

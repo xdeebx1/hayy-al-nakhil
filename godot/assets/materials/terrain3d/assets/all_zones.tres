@@ -1,0 +1,314 @@
+[gd_resource type="Terrain3DAssets" load_steps=67 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road007_albedo_height.dds" id="0a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road007_normal_rough.dds" id="0n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground092A_albedo_height.dds" id="1a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground092A_normal_rough.dds" id="1n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground093C_albedo_height.dds" id="2a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground093C_normal_rough.dds" id="2n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/park_sand_albedo_height.dds" id="3a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/park_sand_normal_rough.dds" id="3n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground061_albedo_height.dds" id="4a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground061_normal_rough.dds" id="4n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road009C_albedo_height.dds" id="5a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road009C_normal_rough.dds" id="5n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground068_albedo_height.dds" id="6a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground068_normal_rough.dds" id="6n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_01_albedo_height.dds" id="7a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_01_normal_rough.dds" id="7n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/damp_beach_sand_02_albedo_height.dds" id="8a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/damp_beach_sand_02_normal_rough.dds" id="8n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_03_albedo_height.dds" id="9a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_03_normal_rough.dds" id="9n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_02_albedo_height.dds" id="10a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/sand_02_normal_rough.dds" id="10n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Rock051_albedo_height.dds" id="11a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Rock051_normal_rough.dds" id="11n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground031_albedo_height.dds" id="12a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground031_normal_rough.dds" id="12n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Rock029_albedo_height.dds" id="13a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Rock029_normal_rough.dds" id="13n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Rock063_albedo_height.dds" id="14a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Rock063_normal_rough.dds" id="14n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road013A_albedo_height.dds" id="15a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Road013A_normal_rough.dds" id="15n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground104_albedo_height.dds" id="16a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground104_normal_rough.dds" id="16n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground048_albedo_height.dds" id="17a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground048_normal_rough.dds" id="17n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground057_albedo_height.dds" id="18a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground057_normal_rough.dds" id="18n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground109_albedo_height.dds" id="19a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground109_normal_rough.dds" id="19n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground111_albedo_height.dds" id="20a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Ground111_normal_rough.dds" id="20n"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Asphalt025C_albedo_height.dds" id="21a"]
+[ext_resource type="Texture2D" path="res://assets/materials/terrain3d/textures/Asphalt025C_normal_rough.dds" id="21n"]
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_0"]
+name = "Road007_Road007"
+id = 0
+albedo_texture = ExtResource("0a")
+normal_texture = ExtResource("0n")
+uv_scale = 0.1250
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_1"]
+name = "Ground092A_Ground092A"
+id = 1
+albedo_texture = ExtResource("1a")
+normal_texture = ExtResource("1n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_2"]
+name = "Ground093C_Ground093C"
+id = 2
+albedo_texture = ExtResource("2a")
+normal_texture = ExtResource("2n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_3"]
+name = "park_sand_park_sand"
+id = 3
+albedo_texture = ExtResource("3a")
+normal_texture = ExtResource("3n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_4"]
+name = "Ground061_Ground061"
+id = 4
+albedo_texture = ExtResource("4a")
+normal_texture = ExtResource("4n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_5"]
+name = "Road009C_Road009C"
+id = 5
+albedo_texture = ExtResource("5a")
+normal_texture = ExtResource("5n")
+uv_scale = 0.1250
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_6"]
+name = "Ground068_Ground068"
+id = 6
+albedo_texture = ExtResource("6a")
+normal_texture = ExtResource("6n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_7"]
+name = "sand_01_sand_01"
+id = 7
+albedo_texture = ExtResource("7a")
+normal_texture = ExtResource("7n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_8"]
+name = "damp_beach_sand_02_damp_beach_sand_02"
+id = 8
+albedo_texture = ExtResource("8a")
+normal_texture = ExtResource("8n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_9"]
+name = "sand_03_sand_03"
+id = 9
+albedo_texture = ExtResource("9a")
+normal_texture = ExtResource("9n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_10"]
+name = "sand_02_sand_02"
+id = 10
+albedo_texture = ExtResource("10a")
+normal_texture = ExtResource("10n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_11"]
+name = "Rock051_Rock051"
+id = 11
+albedo_texture = ExtResource("11a")
+normal_texture = ExtResource("11n")
+uv_scale = 0.2000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_12"]
+name = "Ground031_Ground031"
+id = 12
+albedo_texture = ExtResource("12a")
+normal_texture = ExtResource("12n")
+uv_scale = 0.2000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_13"]
+name = "Rock029_Rock029"
+id = 13
+albedo_texture = ExtResource("13a")
+normal_texture = ExtResource("13n")
+uv_scale = 0.1667
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_14"]
+name = "Rock063_Rock063"
+id = 14
+albedo_texture = ExtResource("14a")
+normal_texture = ExtResource("14n")
+uv_scale = 0.2000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_15"]
+name = "Road013A_Road013A"
+id = 15
+albedo_texture = ExtResource("15a")
+normal_texture = ExtResource("15n")
+uv_scale = 0.1250
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_16"]
+name = "Ground104_Ground104"
+id = 16
+albedo_texture = ExtResource("16a")
+normal_texture = ExtResource("16n")
+uv_scale = 0.1000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_17"]
+name = "Ground048_Ground048"
+id = 17
+albedo_texture = ExtResource("17a")
+normal_texture = ExtResource("17n")
+uv_scale = 0.1000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_18"]
+name = "Ground057_Ground057"
+id = 18
+albedo_texture = ExtResource("18a")
+normal_texture = ExtResource("18n")
+uv_scale = 0.1250
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_19"]
+name = "Ground109_Ground109"
+id = 19
+albedo_texture = ExtResource("19a")
+normal_texture = ExtResource("19n")
+uv_scale = 0.1250
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_20"]
+name = "Ground111_Ground111"
+id = 20
+albedo_texture = ExtResource("20a")
+normal_texture = ExtResource("20n")
+uv_scale = 0.1000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[sub_resource type="Terrain3DTextureAsset" id="tex_21"]
+name = "Asphalt025C_Asphalt025C"
+id = 21
+albedo_texture = ExtResource("21a")
+normal_texture = ExtResource("21n")
+uv_scale = 0.1000
+roughness = 0.0
+normal_depth = 1.0
+detiling_rotation = 0.35
+detiling_shift = 0.35
+ao_strength = 0.5
+
+[resource]
+resource_name = "all_zones_terrain3d"
+texture_list = [SubResource("tex_0"), SubResource("tex_1"), SubResource("tex_2"), SubResource("tex_3"), SubResource("tex_4"), SubResource("tex_5"), SubResource("tex_6"), SubResource("tex_7"), SubResource("tex_8"), SubResource("tex_9"), SubResource("tex_10"), SubResource("tex_11"), SubResource("tex_12"), SubResource("tex_13"), SubResource("tex_14"), SubResource("tex_15"), SubResource("tex_16"), SubResource("tex_17"), SubResource("tex_18"), SubResource("tex_19"), SubResource("tex_20"), SubResource("tex_21")]
