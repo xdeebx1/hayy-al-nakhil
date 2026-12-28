@@ -1731,7 +1731,14 @@
   "bytes_out": 0
  },
  "port_0d416a9bcfc14978aa50e80281dfe9a5_gltf.7z": {
-  "specgloss": "unknown",
-  "note": "the .7z (27 volumes, 659,929,610 bytes) holds ONE inner zip of 659,929,408 bytes; reading its scene.gltf needs the inner zip extracted, which needs ~1.3 GB of scratch and the workspace budget is 1 GB. Not scanned yet."
+  "specgloss": false,
+  "required": null,
+  "used": [
+   "KHR_materials_specular"
+  ],
+  "meshes": 63,
+  "materials": 13,
+  "nodes": 129,
+  "note": "27 volumes -> one inner 659,929,408-byte zip -> scene.gltf 147,514 bytes. Does NOT require spec-gloss; KHR_materials_specular is optional and Godot accepts it."
  }
 }
