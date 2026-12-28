@@ -97,17 +97,17 @@ func _sand_assets() -> Terrain3DAssets:
 	var a: Terrain3DAssets = Terrain3DAssets.new()
 	var t: Terrain3DTextureAsset = Terrain3DTextureAsset.new()
 	t.name = "sand_03"
-	var alb: Image = Image.load_from_file("res://assets/surfaces/sand_03_diff_2k.png")
+	var alb: Image = Image.load_from_file("res://assets/surfaces/nature_sand_dry_1k.png")
 	alb.convert(Image.FORMAT_RGBA8)
 	alb.generate_mipmaps()
 	t.albedo_texture = ImageTexture.create_from_image(alb)
-	var nor: Image = Image.load_from_file("res://assets/surfaces/sand_03_nor_gl_2k.png")
+	var nor: Image = Image.load_from_file("res://assets/surfaces/nature_sand_dry_nor_1k.png")
 	nor.convert(Image.FORMAT_RGBA8)
 	nor.generate_mipmaps()
 	t.normal_texture = ImageTexture.create_from_image(nor)
 	t.roughness = 0.88
-	t.albedo_color = Color(1.55, 1.75, 1.95)   # corrected from the measured frame mean #79513c against the Matruh reference #d1c8af
-	t.uv_scale = 1.1
+	t.albedo_color = Color(1.10, 1.14, 1.22)   # atlas dry-sand albedo #a5956f sits 21-25% under #d1c8af; this closes part of it without touching exposure
+	t.uv_scale = 1.7
 	t.normal_depth = 0.22
 	var arr: Array[Terrain3DTextureAsset] = []
 	arr.resize(32)
