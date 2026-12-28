@@ -1,0 +1,41 @@
+{
+  "area": "environment frame: terrain + sea + mountain + golden hour sky",
+  "camera_position": [
+    -3900.0,
+    5.54187440872192,
+    900.0
+  ],
+  "camera_rotation_deg": [
+    0.0,
+    90.0,
+    0.0
+  ],
+  "fov_deg": 62.0,
+  "pitch_deg": 0.0,
+  "resolution": [
+    640.0,
+    360.0
+  ],
+  "shot": "res://tests/atlas_install/atlas.png",
+  "sun": {
+    "azimuth_deg": -95.0,
+    "color": [
+      1.0,
+      0.72,
+      0.42
+    ],
+    "elevation_deg": 12.0,
+    "energy": 2.2
+  },
+  "terrain_source": "data/terrain/island_heightmap_final_30m.raw (north row first, flipped once at import)",
+  "time_utc": "2026-12-28T15:25:57",
+  "world": {
+    "island_m": [
+      9720.0,
+      10530.0
+    ],
+    "metres_per_heightmap_px": 30.0,
+    "sea_level_y": 0.0
+  },
+  "yaw_deg": 90.0
+}
