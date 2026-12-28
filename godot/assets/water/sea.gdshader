@@ -1,5 +1,5 @@
 shader_type spatial;
-render_mode blend_mix, depth_draw_opaque, cull_back, diffuse_burley, specular_schlick_ggx;
+render_mode blend_mix, depth_draw_never, cull_back, diffuse_burley, specular_schlick_ggx;
 
 // Sea surface for Hayy al-Nakhil. Colour comes from the water depth behind the
 // surface (read from the depth buffer), plus a foam line where the water meets land.
@@ -14,10 +14,12 @@ uniform float depth_deep : hint_range(0.0, 60.0) = 18.0;
 uniform vec3 foam_color : source_color = vec3(0.92, 0.95, 0.96);
 uniform float foam_width : hint_range(0.0, 8.0) = 1.6;
 uniform float foam_softness : hint_range(0.0, 4.0) = 1.0;
-uniform float surface_ripple : hint_range(0.0, 1.0) = 0.06;
+uniform float surface_ripple : hint_range(0.0, 1.0) = 0.015;
+
+uniform sampler2D depth_tex : hint_depth_texture;
 
 float linear_depth_at(vec2 uv, mat4 inv_proj) {
-	float d = texture(DEPTH_TEXTURE, uv).x;
+	float d = texture(depth_tex, uv).x;
 	vec3 ndc = vec3(uv, d) * 2.0 - 1.0;
 	vec4 view = inv_proj * vec4(ndc, 1.0);
 	return -(view.z / view.w);

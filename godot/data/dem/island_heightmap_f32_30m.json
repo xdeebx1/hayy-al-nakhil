@@ -4,8 +4,9 @@
   "dtype": "float32",
   "order": "row-major, north row first",
   "metres_per_px": 30.0,
-  "min_m": 0.0,
+  "min_m": -12.0,
   "max_m": 48.35,
-  "source": "data/dem/island_heightmap_16bit_carved.png (carved by the channels agent, 28 Dec 2026), downsampled 3x from the 10 m grid",
-  "carve": "3891 cells changed vs the uncarved DEM, all lowered, deepest cut 5.77 m; 0 cells raised (verified here by differencing the two PNGs)"
+  "source": "data/dem/island_heightmap_16bit_carved.png for land; seabed generated from the plan mask distance (NOT a DEM value)",
+  "seabed": "-1.0 m at the shoreline falling to -12.0 m at 300 m offshore",
+  "carve": "3891 cells changed vs the uncarved DEM, all lowered, deepest cut 5.77 m"
 }

@@ -1,0 +1,34 @@
+{
+  "area": "whole island, top down",
+  "camera_looking_at": [
+    0.0,
+    -1.0,
+    0.0000000437113882867379
+  ],
+  "camera_position": [
+    0.0,
+    16000.0,
+    0.100000001490116
+  ],
+  "camera_rotation_deg": [
+    -90.0,
+    0.0,
+    0.0
+  ],
+  "fov_deg": 60.0,
+  "resolution": [
+    1280.0,
+    720.0
+  ],
+  "shot": "res://capture_topdown.png",
+  "terrain_source": "data/dem/island_heightmap_16bit_carved.png (Copernicus GLO-30, carved) + land floor from the plan mask",
+  "time_utc": "2026-12-28T11:26:30",
+  "world": {
+    "island_m": [
+      9720.0,
+      10530.0
+    ],
+    "metres_per_heightmap_px": 30.0,
+    "sea_level_y": 0.0
+  }
+}
