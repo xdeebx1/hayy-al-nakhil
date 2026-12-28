@@ -1,0 +1,26 @@
+{
+  "coast_floor_m": 1.5,
+  "inland_floor_m": 8.0,
+  "ramp_m": 300.0,
+  "land_km2": 51.43,
+  "streets_total": 221,
+  "streets_over_half_zero_before": 19,
+  "streets_over_half_zero_after": 2,
+  "points_zero_pct_before": 9.4,
+  "points_zero_pct_after": 1.9,
+  "land_cells_at_or_below_half_m": 0,
+  "method": "land mask from the plan sheet's sea colours (deep sea RGB 10,27,46 and shallow 26,72,109, tolerance 26, box-filtered to 324x351 cells); floor rises linearly from 1.5 m at the coast to 8.0 m at 300 m inland; final height = max(DEM, floor) on land, 0 on sea",
+  "zero_ground_test": "a street counts as on zero ground when more than half of its centreline samples fall at <= 0.5 m",
+  "remaining": [
+    {
+      "street": "S059",
+      "district": 3,
+      "fraction_on_zero": 0.73
+    },
+    {
+      "street": "S192",
+      "district": 12,
+      "fraction_on_zero": 0.72
+    }
+  ]
+}

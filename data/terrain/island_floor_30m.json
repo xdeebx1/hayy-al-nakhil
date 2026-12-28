@@ -1,0 +1,12 @@
+{
+  "width": 324,
+  "height": 351,
+  "dtype": "float32",
+  "order": "row-major, north row first",
+  "metres_per_px": 30.0,
+  "note": "height = max(DEM, coast-to-inland floor) on land, 0 on sea",
+  "min_m": 2.15,
+  "max_m": 48.27,
+  "land_cells": 57139,
+  "sea_cells": 56585
+}

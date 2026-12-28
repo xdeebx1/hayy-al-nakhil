@@ -24,10 +24,30 @@ func _ready() -> void:
 	terrain.vertex_spacing = mpp
 	add_child(terrain)
 	terrain.owner = self
+	terrain.free_editor_textures = false
+
+	# PREVIEW ONLY: plain earth albedo so the landform reads. Real downloaded PBR
+	# layers replace this in the next step; nothing here is a finished material.
+	var flat := Image.create_empty(64, 64, false, Image.FORMAT_RGB8)
+	flat.fill(Color(0.42, 0.35, 0.26))
+	flat.generate_mipmaps()
+	var earth: Terrain3DTextureAsset = Terrain3DTextureAsset.new()
+	earth.name = "preview_earth"
+	earth.albedo_texture = ImageTexture.create_from_image(flat)
+	earth.uv_scale = 0.05
+	print("T1 ", Time.get_ticks_msec())
+	terrain.assets.set_texture_asset(0, earth)
+	print("T2 ", Time.get_ticks_msec())
+	terrain.material.world_background = Terrain3DMaterial.NONE
+	terrain.material.auto_shader_enabled = true
+	terrain.material.set_shader_param("auto_slope", 10)
+	print("T3 ", Time.get_ticks_msec())
 
 	var world_w: float = w * mpp
 	var world_h: float = h * mpp
-	terrain.data.import_images([img, null, null], Vector3(-world_w * 0.5, 0.0, -world_h * 0.5), 0.0, 1.0)
+	var ctrl := Image.create_empty(w, h, false, Image.FORMAT_RGBA8)
+	ctrl.fill(Color(0, 0, 0, 0))          # base texture id 0 everywhere, no holes
+	terrain.data.import_images([img, ctrl, null], Vector3(-world_w * 0.5, 0.0, -world_h * 0.5), 0.0, 1.0)
 	print("REGIONS ", terrain.data.get_region_count(), " world=", world_w, "x", world_h)
 
 	var cam := Camera3D.new()
@@ -38,7 +58,7 @@ func _ready() -> void:
 
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-50, 35, 0)
-	sun.shadow_enabled = true
+	sun.shadow_enabled = false
 	sun.directional_shadow_max_distance = 8000.0
 	add_child(sun)
 
@@ -55,6 +75,7 @@ func _ready() -> void:
 	# shot 1: top down over the whole island
 	cam.global_position = Vector3(0, 16000, 0.1)
 	cam.look_at(Vector3.ZERO, Vector3(0, 0, -1))
+	print("T4 ", Time.get_ticks_msec())
 	await _shoot("res://capture_topdown.png")
 
 	# shot 2: low angle from the south-west, looking across the island
@@ -66,9 +87,11 @@ func _ready() -> void:
 	get_tree().quit()
 
 func _shoot(path: String) -> void:
-	for i in 10:
+	for i in 4:
+		print("PF ", i, " ", Time.get_ticks_msec())
 		await get_tree().process_frame
-	for i in 40:
+	for i in 3:
+		print("FP ", i, " ", Time.get_ticks_msec())
 		await RenderingServer.frame_post_draw
 	var img := get_viewport().get_texture().get_image()
 	img.save_png(path)
