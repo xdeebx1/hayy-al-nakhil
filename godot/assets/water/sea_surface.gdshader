@@ -49,10 +49,6 @@ void fragment() {
 	col = mix(col, foam_color, foam * 0.9);
 	a = max(a, foam * 0.95);
 
-	// far water must dissolve into the fog, never end in a hard strip at the far plane
-	float cam_dist = length(v_world - CAMERA_POSITION_WORLD);
-	a *= 1.0 - smoothstep(1800.0, 4600.0, cam_dist);
-
 	ALBEDO = col;
 	ALPHA = a;
 	ROUGHNESS = mix(0.06, 0.30, foam);
