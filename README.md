@@ -1,10 +1,35 @@
-# حيّ النخيل — Unity rebuild (work in progress)
+# حيّ النخيل
 
-Unity 6 LTS (6000.x), Built-in render pipeline, no packages.
+مدينة جزيرة مبنية من خطة تقسيم مرسومة، بمكتبة موديلات منزّلة فقط، بدون أي أصول مصنوعة يدويًا.
 
-- data/plan_spec.json — zoning plan as data: 14 districts, counts (2,577 total, matches the plan), street widths, areas, island size.
-- data/model_manifest.csv — the 331-entry model library manifest (all CC-BY).
-- data/library_index.json — manifest joined with the Drive inventory: 165 models with measured footprint, height, triangles, Drive folder and package filename.
-- docs/STATE-UNITY.md — full handover: brief, sources, Drive folder ids, tooling, decisions, open questions, next steps.
+## المحرك: Godot 4.8
 
-Target Unity version string: 6000.0.58f1 (Unity 6 LTS) — to be confirmed against what he installs.
+**المشروع الحالي هو Godot 4.8.** مسار Unity اتوقف نهائيًا في 28 ديسمبر 2026 بناءً على قرار صاحب المشروع («هنكمل علي جودوت»)، ومفيش أي مشروع Unity شغّال في الريبو. اللي فضل من مرحلة Unity هو البيانات فقط، وهي مش مرتبطة بمحرك.
+
+## اللي في الريبو
+
+| المسار | إيه ده |
+|---|---|
+| godot/ | مشروع Godot 4.8 — المشهد والمحرك والأدوات |
+| godot/addons/terrain_3d | Terrain3D 1.1.0 (MIT) — تفاصيل الترخيص في godot/THIRD-PARTY.md |
+| data/plan_spec.json | أرقام الخطة: 14 منطقة، 2,577 مبنى، المساحات وعروض الشوارع |
+| data/dem/ | خريطة الارتفاعات الحقيقية (Copernicus GLO-30) وبياناتها |
+| data/terrain/ | أرضية اليابسة المحسوبة من قناع الخطة |
+| data/asset_coverage.csv | تغطية المكتبة: 265 صفًا (119 مستخدم، 145 مؤجّل) |
+| data/model_manifest.csv | مانيفست المكتبة |
+| docs/ | تقارير وملاحظات (terrain-notes.md فيه قرارات الأرض والأخطاء المحلولة) |
+
+## قواعد البناء
+
+- كل حاجة ظاهرة بتيجي من مكتبة الموديلات المنزّلة. مفيش شجر أو صخر أو هندسة مُختلقة بالكود.
+- الكود بيجمّع ويحط وبيحرك الكاميرا، مش بيولّد عالم.
+- المدينة أمريكية (قرار 26 ديسمبر 2026): مفيش مسجد ولا مفردات مصرية في البناء.
+- مفيش مياه في المرحلة الأولى.
+
+## تشغيل
+
+```
+godot --path godot --rendering-driver vulkan --rendering-method forward_plus
+```
+
+**مهم:** Terrain3D بيتجمّد على gl_compatibility. لازم Forward+ على Vulkan (lavapipe بيسد لو مفيش كارت شاشة). التفاصيل في docs/terrain-notes.md.

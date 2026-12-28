@@ -36,7 +36,9 @@ func _ready() -> void:
 	earth.albedo_texture = ImageTexture.create_from_image(flat)
 	earth.uv_scale = 0.05
 	print("T1 ", Time.get_ticks_msec())
-	terrain.assets.set_texture_asset(0, earth)
+	terrain.assets.set_texture_asset(0, _tex("sand_03_diff_2k.png", 0.08))
+	terrain.assets.set_texture_asset(1, _tex("dirt_aerial_02_diff_2k.png", 0.06))
+	terrain.assets.set_texture_asset(2, _tex("mud_cracked_dry_03_diff_2k.png", 0.07))
 	print("T2 ", Time.get_ticks_msec())
 	terrain.material.world_background = Terrain3DMaterial.NONE
 	terrain.material.auto_shader_enabled = true
@@ -45,8 +47,8 @@ func _ready() -> void:
 
 	var world_w: float = w * mpp
 	var world_h: float = h * mpp
-	var ctrl := Image.create_empty(w, h, false, Image.FORMAT_RGBA8)
-	ctrl.fill(Color(0, 0, 0, 0))          # base texture id 0 everywhere, no holes
+	var ctrl: Image = Image.load_from_file("res://assets/surfaces/control_district_3_7.png")
+	ctrl.resize(w, h, Image.INTERPOLATE_NEAREST)
 	terrain.data.import_images([img, ctrl, null], Vector3(-world_w * 0.5, 0.0, -world_h * 0.5), 0.0, 1.0)
 	print("REGIONS ", terrain.data.get_region_count(), " world=", world_w, "x", world_h)
 
@@ -79,12 +81,22 @@ func _ready() -> void:
 	await _shoot("res://capture_topdown.png")
 
 	# shot 2: low angle from the south-west, looking across the island
-	cam.global_position = Vector3(-6000, 900, -7000)
-	cam.look_at(Vector3(500, 200, 500), Vector3.UP)
+	cam.global_position = Vector3(-1200, 420, -2200)
+	cam.look_at(Vector3(-200, 20, -900), Vector3.UP)
 	await _shoot("res://capture_lowangle.png")
 
 	print("CAM_LOW ", cam.global_position)
 	get_tree().quit()
+
+func _tex(fname: String, uv: float) -> Terrain3DTextureAsset:
+	var t: Terrain3DTextureAsset = Terrain3DTextureAsset.new()
+	t.name = fname.get_basename()
+	var img: Image = Image.load_from_file("res://assets/surfaces/" + fname)
+	img.convert(Image.FORMAT_RGBA8)
+	img.generate_mipmaps()
+	t.albedo_texture = ImageTexture.create_from_image(img)
+	t.uv_scale = uv
+	return t
 
 func _shoot(path: String) -> void:
 	for i in 4:
