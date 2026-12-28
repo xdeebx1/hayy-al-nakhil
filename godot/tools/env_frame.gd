@@ -16,6 +16,7 @@ func _ready() -> void:
 	var yaw := -95.0
 	var pitch := -3.0
 	var eye := 1.7
+	var fogmode := "game"
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--q="): q = a.substr(4)
 		elif a.begins_with("--shot="): shot = a.substr(7)
@@ -25,16 +26,16 @@ func _ready() -> void:
 		elif a.begins_with("--yaw="): yaw = float(a.substr(6))
 		elif a.begins_with("--pitch="): pitch = float(a.substr(8))
 		elif a.begins_with("--eye="): eye = float(a.substr(6))
+		elif a.begins_with("--fog="): fogmode = a.substr(6)
 	print("ENV q=", q, " shot=", shot, " cam=", cam_xz, " yaw=", yaw, " pitch=", pitch)
 
 	_build_terrain()
 	_build_sea()
-	_build_mountain()
 	_build_palms(cam_xz)
-	_build_light(q)
+	_build_light(q, fogmode)
 
 	var cam := Camera3D.new()
-	cam.far = 60000.0
+	cam.far = 5000.0 if fogmode == "game" else 60000.0
 	cam.fov = 62.0
 	cam.near = 0.1
 	add_child(cam)
@@ -46,8 +47,8 @@ func _ready() -> void:
 
 	var light := DirectionalLight3D.new()
 	light.rotation_degrees = Vector3(-12.0, -95.0, 0.0)   # 12 deg above the horizon, in the west
-	light.light_color = Color(1.0, 0.70, 0.40)
-	light.light_energy = 3.0
+	light.light_color = Color(1.0, 0.81, 0.37)
+	light.light_energy = 1.1
 	light.shadow_enabled = true
 	light.directional_shadow_max_distance = 400.0
 	light.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
@@ -103,7 +104,7 @@ func _sand_assets() -> Terrain3DAssets:
 	nor.generate_mipmaps()
 	t.normal_texture = ImageTexture.create_from_image(nor)
 	t.roughness = 0.88
-	t.albedo_color = Color(1.0, 1.0, 1.0)
+	t.albedo_color = Color(1.55, 1.75, 1.95)   # corrected from the measured frame mean #79513c against the Matruh reference #d1c8af
 	t.uv_scale = 0.35
 	t.normal_depth = 1.0
 	var arr: Array[Terrain3DTextureAsset] = []
@@ -115,28 +116,18 @@ func _sand_assets() -> Terrain3DAssets:
 	return a
 
 func _build_sea() -> void:
-	var mesh: Mesh = load("res://assets/water/sea_surface.obj")
+	var mesh: Mesh = load("res://data/terrain/sea_surface_30m.obj")
 	if mesh == null:
 		push_error("sea mesh missing")
 		return
 	var mi := MeshInstance3D.new()
 	mi.name = "Sea"
 	mi.mesh = mesh
-	var m := StandardMaterial3D.new()
-	m.albedo_color = Color(0.20, 0.58, 0.62)   # #2b8692 lifted a touch for a backlit sea
-	m.roughness = 0.06
-	m.metallic = 0.30
-	m.metallic_specular = 0.8
-	var nm: Image = Image.load_from_file("res://assets/water/water_normal.png")
-	nm.convert(Image.FORMAT_RGBA8)
-	nm.generate_mipmaps()
-	var nt := ImageTexture.create_from_image(nm)
-	m.normal_enabled = true
-	m.normal_texture = nt
-	m.uv1_scale = Vector3(400, 400, 1)
-	m.uv1_triplanar = false
-	mi.material_override = m
-	mi.position = Vector3(0.0, -0.30, 0.0)   # below the beach surface: the terrain defines the waterline, no z-fighting
+	var wm := ShaderMaterial.new()
+	wm.shader = load("res://assets/water/sea_surface.gdshader")
+	wm.set_shader_parameter("normal_tex", load("res://assets/water/water_normal.png"))
+	mi.material_override = wm
+	mi.position = Vector3(0.0, 0.0, 0.0)   # sea level 0: the mesh stops at the terrain 0 m contour
 	add_child(mi)
 	var aabb: AABB = mesh.get_aabb()
 	print("SEA aabb=", aabb, " surfaces=", mesh.get_surface_count())
@@ -231,7 +222,7 @@ func _mesh_aabb(n: Node) -> AABB:
 				first = false
 	return box
 
-func _build_light(q: String) -> void:
+func _build_light(q: String, fogmode: String) -> void:
 	var env := WorldEnvironment.new()
 	var e := Environment.new()
 	var pano := ProceduralSkyMaterial.new()
@@ -249,9 +240,10 @@ func _build_light(q: String) -> void:
 	e.background_mode = Environment.BG_SKY
 	e.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
 	e.ambient_light_sky_contribution = 1.0
-	e.ambient_light_energy = 0.95
+	e.ambient_light_energy = 1.0
+	e.ambient_light_color = Color(0.58, 0.77, 0.98)
 	e.tonemap_mode = Environment.TONE_MAPPER_AGX
-	e.tonemap_exposure = 1.05
+	e.tonemap_exposure = 0.72
 	e.tonemap_white = 6.0
 	e.glow_enabled = true
 	e.glow_intensity = 0.35
@@ -263,14 +255,18 @@ func _build_light(q: String) -> void:
 	e.fog_aerial_perspective = 0.90
 	e.fog_sky_affect = 0.30
 	e.fog_sun_scatter = 0.15
-	e.fog_depth_begin = 300.0
-	e.fog_depth_end = 45000.0
+	if fogmode == "game":
+		e.fog_depth_begin = 50.0
+		e.fog_depth_end = 500.0
+	else:
+		e.fog_depth_begin = 300.0
+		e.fog_depth_end = 45000.0
 	e.fog_depth_curve = 1.0
 	e.fog_mode = Environment.FOG_MODE_DEPTH
 	if q == "high":
 		e.ssao_enabled = true
 		e.ssao_radius = 2.0
-		e.ssao_intensity = 1.2
+		e.ssao_intensity = 0.4
 		e.ssil_enabled = true
 		e.ssr_enabled = true
 		e.ssr_max_steps = 48

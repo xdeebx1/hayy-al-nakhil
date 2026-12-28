@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dstwqwh7feutw"
+
+[deps]
+
+files=["res://data/materials/nature/nature_sets.role.translation", "res://data/materials/nature/nature_sets.texture.translation", "res://data/materials/nature/nature_sets.tile.translation", "res://data/materials/nature/nature_sets.uv.translation", "res://data/materials/nature/nature_sets.albedo.translation", "res://data/materials/nature/nature_sets.normal.translation", "res://data/materials/nature/nature_sets.bytes.translation"]
+
+source_file="res://data/materials/nature/nature_sets.csv"
+dest_files=["res://data/materials/nature/nature_sets.role.translation", "res://data/materials/nature/nature_sets.texture.translation", "res://data/materials/nature/nature_sets.tile.translation", "res://data/materials/nature/nature_sets.uv.translation", "res://data/materials/nature/nature_sets.albedo.translation", "res://data/materials/nature/nature_sets.normal.translation", "res://data/materials/nature/nature_sets.bytes.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
