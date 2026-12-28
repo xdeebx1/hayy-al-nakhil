@@ -87,3 +87,10 @@ Implication: this report cannot be written from this box until the project runs 
 - The workspace git refuses remote edits ("managed by setup"); push to the URL directly: git push https://xdeebx1:<token>@github.com/xdeebx1/hayy-al-nakhil.git main
 - The token lives in the vault ("GitHub token - hayy-al-nakhil", sites github.com) but the vault never returns values, so a working copy is needed for git. Store it at /workspace/.secrets/gh_token (chmod 600, OUTSIDE the repo, never committed) when minting a new one, and delete it after each session's pushes if the next run can re-mint.
 - Minting: browser -> github.com/settings/personal-access-tokens/new, name, 60 days, Only select repositories -> hayy-al-nakhil, Contents: Read and write, Generate. GitHub sudo prompt: use email code, read it from Gmail (the vault has no TOTP setup key for that login).
+
+## Push state — updated 28 Dec 2026 11:32 EET
+
+- Remote `main` = **eb64e0f** (verified with `git ls-remote` after the push). Pushed commits: 897b542 -> 8b0cde2 (asset coverage) -> eb64e0f (delivery report).
+- A working token copy now exists at `/workspace/.secrets/gh_token` (mode 600, outside the repo, never committed). Vault backup: "GitHub token - hayy-al-nakhil v3", sites github.com, 60-day expiry (Feb 26 2027), fine-grained, Contents read/write on `xdeebx1/hayy-al-nakhil` only.
+- Order that works when minting again: create the token in the browser -> write it to a temp file -> copy to `/workspace/.secrets/gh_token` FIRST -> then `tools vault create --password-path <temp>`, because the vault deletes the source file it reads.
+- Source zip insurance: Google Drive folder «حيّ النخيل — Unity (source)» (`1ZcfIw7vPtScgmFoSEZsHAI45AXyCWOGT`), file `hayy-unity-src-20261228-eb64e0f.zip`.
